@@ -183,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261205T180000
 DTEND;TZID=Europe/Warsaw:20261205T230000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20260327T104006Z
 LAST-MODIFIED:20260327T104006Z
 UID:10047632-1796493600-1796511600@plasterlodzki.pl
@@ -196,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261205T190000
 DTEND;TZID=Europe/Warsaw:20261205T233000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T211130Z
 LAST-MODIFIED:20260814T115801Z
 UID:10029261-1796497200-1796513400@plasterlodzki.pl
@@ -209,7 +209,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261205T200000
 DTEND;TZID=Europe/Warsaw:20261205T230000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T185543Z
 LAST-MODIFIED:20261113T123409Z
 UID:10029168-1796500800-1796511600@plasterlodzki.pl
@@ -222,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261205T210000
 DTEND;TZID=Europe/Warsaw:20261205T230000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T161347Z
 LAST-MODIFIED:20261113T120722Z
 UID:10029109-1796504400-1796511600@plasterlodzki.pl
@@ -235,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261206T180000
 DTEND;TZID=Europe/Warsaw:20261206T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20250629T191225Z
 LAST-MODIFIED:20260130T143707Z
 UID:10041980-1796580000-1796590800@plasterlodzki.pl
@@ -248,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261206T180000
 DTEND;TZID=Europe/Warsaw:20261206T213000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221118T131452Z
 LAST-MODIFIED:20261113T123427Z
 UID:10028923-1796580000-1796592600@plasterlodzki.pl
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261206T190000
 DTEND;TZID=Europe/Warsaw:20261206T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20230317T142725Z
 LAST-MODIFIED:20260724T102556Z
 UID:10030465-1796583600-1796594400@plasterlodzki.pl
@@ -274,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261207T190000
 DTEND;TZID=Europe/Warsaw:20261207T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20230120T095505Z
 LAST-MODIFIED:20261030T105636Z
 UID:10029919-1796670000-1796677200@plasterlodzki.pl
@@ -287,7 +287,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261210T183000
 DTEND;TZID=Europe/Warsaw:20261210T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20230113T094437Z
 LAST-MODIFIED:20261030T143209Z
 UID:10029841-1796927400-1796940000@plasterlodzki.pl
@@ -300,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261210T210000
 DTEND;TZID=Europe/Warsaw:20261210T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10050994-1796936400-1796940000@plasterlodzki.pl
@@ -313,7 +313,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261211T190000
 DTEND;TZID=Europe/Warsaw:20261211T223000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20230217T114354Z
 LAST-MODIFIED:20261113T130906Z
 UID:10030209-1797015600-1797028200@plasterlodzki.pl
@@ -326,7 +326,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261211T190000
 DTEND;TZID=Europe/Warsaw:20261211T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20231018T140036Z
 LAST-MODIFIED:20260808T102137Z
 UID:10031979-1797015600-1797026400@plasterlodzki.pl
@@ -339,7 +339,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261211T200000
 DTEND;TZID=Europe/Warsaw:20261211T213000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20250629T080939Z
 LAST-MODIFIED:20260619T120058Z
 UID:10041674-1797019200-1797024600@plasterlodzki.pl
@@ -352,7 +352,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261211T210000
 DTEND;TZID=Europe/Warsaw:20261211T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20230120T093905Z
 LAST-MODIFIED:20261113T120623Z
 UID:10029909-1797022800-1797022800@plasterlodzki.pl
@@ -365,7 +365,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T180000
 DTEND;TZID=Europe/Warsaw:20261212T203000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20250629T191716Z
 LAST-MODIFIED:20261030T145830Z
 UID:10041989-1797098400-1797107400@plasterlodzki.pl
@@ -378,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T180000
 DTEND;TZID=Europe/Warsaw:20261212T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20250502T080556Z
 LAST-MODIFIED:20260724T100919Z
 UID:10050389-1797098400-1797109200@plasterlodzki.pl
@@ -391,7 +391,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T190000
 DTEND;TZID=Europe/Warsaw:20261212T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221222T221551Z
 LAST-MODIFIED:20260814T120841Z
 UID:10029487-1797102000-1797112800@plasterlodzki.pl
@@ -404,7 +404,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T190000
 DTEND;TZID=Europe/Warsaw:20261212T223000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T211410Z
 LAST-MODIFIED:20260717T125916Z
 UID:10029267-1797102000-1797114600@plasterlodzki.pl
@@ -417,7 +417,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T200000
 DTEND;TZID=Europe/Warsaw:20261212T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20180517T134400Z
 LAST-MODIFIED:20261113T123510Z
 UID:10014776-1797105600-1797109200@plasterlodzki.pl
@@ -430,7 +430,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T210000
 DTEND;TZID=Europe/Warsaw:20261212T223000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20260305T175638Z
 LAST-MODIFIED:20261113T120652Z
 UID:10039122-1797109200-1797114600@plasterlodzki.pl
@@ -443,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261215T200000
 DTEND;TZID=Europe/Warsaw:20261215T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20250717T091307Z
 LAST-MODIFIED:20260522T124152Z
 UID:10042439-1797364800-1797372000@plasterlodzki.pl
@@ -456,7 +456,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261217T210000
 DTEND;TZID=Europe/Warsaw:20261217T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10050995-1797541200-1797544800@plasterlodzki.pl
@@ -469,7 +469,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261218T180000
 DTEND;TZID=Europe/Warsaw:20261218T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T203001Z
 LAST-MODIFIED:20261030T120750Z
 UID:10029253-1797616800-1797627600@plasterlodzki.pl
@@ -482,7 +482,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261218T190000
 DTEND;TZID=Europe/Warsaw:20261218T220000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20230101T180439Z
 LAST-MODIFIED:20261030T143249Z
 UID:10029654-1797620400-1797631200@plasterlodzki.pl
@@ -495,7 +495,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261218T190000
 DTEND;TZID=Europe/Warsaw:20261218T210000
-DTSTAMP:20261204T071705
+DTSTAMP:20261205T071704
 CREATED:20221202T185909Z
 LAST-MODIFIED:20261030T102547Z
 UID:10029172-1797620400-1797627600@plasterlodzki.pl
@@ -506,9 +506,74 @@ LOCATION:Klub Scenografia\, Zachodnia 81/83\, Łódź\, łódzkie\, Polska
 CATEGORIES:Koncert
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261218T200000
+DTEND;TZID=Europe/Warsaw:20261218T220000
+DTSTAMP:20261205T071704
+CREATED:20261030T150545Z
+LAST-MODIFIED:20261030T150545Z
+UID:10051198-1797624000-1797631200@plasterlodzki.pl
+SUMMARY:HOME ALONE LIVE IN CONCERT
+DESCRIPTION:170 artystów na scenie i kultowy film „Kevin sam w domu” na wielkim ekranie. Home Alone Live in Concert w Łodzi \nŁódź na trasie jednego z najbardziej spektakularnych świątecznych widowisk na świecie. Już 18 grudnia w Atlas Arenie odbędzie się Home Alone Live in Concert – wyjątkowe wydarzenie\, które od lat zachwyca publiczność na całym świecie\, łącząc kultowy film „Kevin sam w domu” z muzyką wykonywaną na żywo przez orkiestrę symfoniczną i chór. \nNa gigantycznym ekranie widzowie obejrzą kultowy film „Kevin sam w domu”\, a legendarna ścieżka dźwiękowa Johna Williamsa zabrzmi na żywo w wykonaniu orkiestry symfonicznej i chóru. Na scenie wystąpi aż 170 artystów – orkiestra symfoniczna oraz chór\, którzy wspólnie stworzą monumentalne widowisko pełne emocji\, świątecznej atmosfery i muzycznego rozmachu. Home Alone Live In Concert należy do najbardziej cenionych produkcji koncertowo-filmowych na świecie i od lat gromadzi tysiące widzów podczas każdego sezonu świątecznego. \nZa pulpitem dyrygenckim stanie światowej sławy dyrygent Sir Dirk Brossé. Występował z najbardziej renomowanymi orkiestrami świata\, w tym m.in. London Symphony Orchestra\, London Philharmonic Orchestra\, Royal Philharmonic Orchestra\, BBC Concert Orchestra\, Vancouver Opera\, Opéra National de Lyon oraz wieloma innymi zespołami w Europie\, Stanach Zjednoczonych i Azji. \nHumor\, wzruszenia\, świąteczna magia oraz jedna z najbardziej rozpoznawalnych ścieżek dźwiękowych w historii kina sprawiają\, że Home Alone Live in Concert jest wydarzeniem\, które zachwyca zarówno dzieci\, jak i dorosłych. To wyjątkowa okazja\, by przeżyć jedną z najbardziej ukochanych świątecznych historii w zupełnie nowy sposób. W grudniu spotkajmy się z Kevinem\, który przypadkowo zostaje sam w domu\, gdy jego rodzina wyjeżdża na święta\, i musi zmierzyć się z dwoma niezdarnymi włamywaczami. Ta ponadczasowa historia po raz kolejny rozbawi\, wzruszy i wprowadzi wszystkich w prawdziwie świąteczny nastrój! \nDzieci do 7. roku życia (włącznie) mają wstęp bezpłatny\, pod warunkiem że nie zajmują osobnego miejsca siedzącego. Przy wejściu wymagane jest okazanie dokumentu potwierdzającego wiek dziecka.
+URL:https://plasterlodzki.pl/wydarzenia/home-alone-live-in-concert/
+LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
+CATEGORIES:Film,Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261218T200000
+DTEND;TZID=Europe/Warsaw:20261218T210000
+DTSTAMP:20261205T071704
+CREATED:20251010T115101Z
+LAST-MODIFIED:20261030T123256Z
+UID:10037944-1797624000-1797627600@plasterlodzki.pl
+SUMMARY:NINJA EPISKOPAT - "UBRYK" release tour
+DESCRIPTION:NINJA EPISKOPAT | 18.12.2026 | Cyrk Pod Zielonym Xiężycem\n\nNinja Episkopat to zespół powstały w marcu 2021 roku\, łączący wpływy muzyki rozrywkowej\, elektronicznej i jazzowej.Ninję tworzą Patrycja Wybrańczyk\, Krzysztof Hadrych i Alex Clov – muzycy o bogatym doświadczeniu scenicznym i artystycznym\, którzy wspólnie wypracowali bezkompromisowe\, intensywne brzmienie.Ten zespół to wybuchowa mieszanka elektroniki\, jazzowej improwizacji i punkowej energii.Ninja Episkopat balansuje między chaosem a precyzją\, tworząc koncertowe doświadczenie pełne napięcia\, ekspresji i nieoczywistych zwrotów akcji.W 2022 roku zespół zadebiutował EP-ką „God Save The Queer”\, a rok później ukazał się ich pierwszy pełnowymiarowy\, koncepcyjny album „All Thoughts Are Bad Thoughts”\, wydany nakładem Audio Cave. Z tym materiałem grupa koncertowała na najważniejszych festiwalach i scenach w Polsce\, m.in. OFF Festival\, Great September\, Jazz Jantar\, True Tone i Soundrive\, a także za granicą – w Czechach\, Niemczech\, Belgii i Luksemburgu. 22 października 2026 roku ukaże się trzeci koncepcyjny album zespołu – „Ubryk”\, wydany przez 33 Records.\nPatrycja Wybrańczyk – perkusjaKrzysztof Hadrych – gitara elektrycznaAlex Clov – saksofon tenorowy i elektronik\n\nKiedy: 18.12.2026Adres: Rewolucji 1905 roku nr 10Drzwi: 20:00Sugerowana wrzutka: 50 zł\n\nPS. W Cyrku jak w domu\, chodzimy bez butów – weźcie czyste buty na zmianę lub kapcie
+URL:https://plasterlodzki.pl/wydarzenia/prekambr-xix-trio-fontanna-michal-gizycki-piotr-dabrowski-5/
+LOCATION:Cyrk Pod Zielonym Xiężycem\, Próchnika 1\, Łódź\, Poland
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261205T071704
+CREATED:20260327T104111Z
+LAST-MODIFIED:20260327T104111Z
+UID:10047634-1797638400-1797724799@plasterlodzki.pl
+SUMMARY:Magic Christmas Concert
+DESCRIPTION:Zapraszamy na magiczny\, spektakularny i otulający koncert największych świątecznych hitów w przepięknych orkiestrowych aranżacjach. Uwielbiane zimowe utwory wykonają wybitni\, utalentowani artyści. \nUsłyszymy i zobaczymy na scenie Kasię Moś\, Kasię Cerekwicką\, Ewelinę Lisowską\, Alicję Szemplińską\, Mietka Szcześniaka\, Staszka Plewniaka\, wystąpi również wyjątkowo energetyczny zespół Sound and Grace oraz Orkiestra Symfoniczna CoOperate Orchestra pod batutą maestro Adama Domurata. \nAll I Want for Christmas\, Last Christmas\, Let it snow\, Rocking around the Christmas tree\, Santa Claus is coming to town\, White Christmas i wiele innych uwielbianych utworów pozwolą poczuć Magię Świąt! Tegoroczna edycja koncertu Magic Christmas Concert wzbogacona zostanie o wszystkim dobrze znane polskie\, zimowe przeboje\, zachęcające do wspólnego śpiewania. \nNastrojowa oprawa wizualna wypełni przestrzeń i będzie wspaniałym tłem dla niezwykłego muzycznego przeżycia. Wsłuchaj się w głosy wyjątkowych artystów i daj się przenieść do niezwykłej krainy świątecznej symfonii. \nCzas trwania koncertu: 1h 45m. \nLink do biletów: https://visualproduction.pl/magic-christmas-concert-lodz-2026/
+URL:https://plasterlodzki.pl/wydarzenia/magic-christmas-concert/
+LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261219T200000
+DTEND;TZID=Europe/Warsaw:20261219T210000
+DTSTAMP:20261205T071704
+CREATED:20251220T230100Z
+LAST-MODIFIED:20260426T100412Z
+UID:10045977-1797710400-1797714000@plasterlodzki.pl
+SUMMARY:Esteriore Brothers
+DESCRIPTION:Viva Italia! Esteriore Brothers po raz pierwszy w Polsce – pełne pasji show z włoskimi hitami\, viralową energią i rodzinną charyzmą! Ponad miliard odsłon online – teraz czas poczuć tę magię na żywo! Nie przegap tej muzycznej uczty! Opis pełny ESTERIORE BROTHERS Po raz pierwszy w Polsce z programem „Viva Italia” Tour 2026 Co sprawia\, że ich koncerty są wyjątkowe? Esteriore Brothers to synonim energii\, pasji i autentyczności. Ich występy to nie tylko muzyka\, to pełne emocji widowiska\, które angażują publiczność od pierwszej do ostatniej nuty. Repertuar obejmuje zarówno ponadczasowe włoskie hity\, takie jak „Volare”\, „Felicità” czy „Sarà perché ti amo”\, jak i autorskie kompozycje z albumów „To Get Her” i „Viva Italia”. Fenomen mediów społecznościowych Ich spontaniczne nagranie z 6 stycznia 2023 roku\, zrealizowane w salonie fryzjerskim Mimmo\, stało się viralem\, zdobywając miliony wyświetleń i przyciągając uwagę fanów na całym świecie. Dziś Esteriore Brothers mogą pochwalić się ponad miliardem odsłon i trzema milionami obserwujących w mediach społecznościowych\, co czyni ich jednymi z najbardziej wpływowych artystów w branży. Uznanie i nagrody W 2024 roku zostali uhonorowani prestiżową nagrodą World Influencer & Blogger Award w kategorii Best Entertainment Influencers\, co potwierdza ich status jako liderów w świecie muzyki i rozrywki. Kim są Esteriore Brothers? Piero\, Mimmo\, Gabriele i Amedeo to nie tylko utalentowani muzycy\, ale przede wszystkim rodzina\, której historia sięga lat 70.\, gdy ich rodzice – Mamma Rosa i Papà Toni – występowali na lokalnych scenach. Dziś bracia kontynuują tę tradycję\, łącząc klasyczne włoskie brzmienia z nowoczesnym stylem\, tworząc niepowtarzalną mieszankę\, która zachwyca publiczność na całym świecie. Nie przegap tej okazji! Koncert Esteriore Brothers to nie tylko muzyczne wydarzenie\, to podróż przez emocje\, wspomnienia i marzenia. To szansa\, by poczuć magię włoskiej muzyki na żywo i stać się częścią niezwykłej historii\, którą bracia tworzą z każdym występem. Zarezerwuj swoje miejsce już dziś i dołącz do grona szczęśliwców\, którzy będą mieli okazję doświadczyć tego wyjątkowego koncertu. Niech muzyka Esteriore Brothers poruszy Twoje serce i pozostawi niezapomniane wspomnienia! \nCzytaj więcej na: https://www.kupbilecik.pl/imprezy/196868/%C5%81%C3%B3d%C5%BA/Esteriore+Brothers+-+%22Viva+Italia%22+Tour+2026/sportu \nu
+URL:https://plasterlodzki.pl/wydarzenia/esteriore-brothers/
+LOCATION:Zatoka Sportu\, Al. Politechniki 10\, Łódź\, łódzkie\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261219T210000
+DTEND;TZID=Europe/Warsaw:20261219T235900
+DTSTAMP:20261205T071704
+CREATED:20221118T124800Z
+LAST-MODIFIED:20260515T092148Z
+UID:10028901-1797714000-1797724740@plasterlodzki.pl
+SUMMARY:Skolim
+DESCRIPTION:SKOLIM – KRÓL LATINO PONOWNIE W NARRAGANSET!  NAJBARDZIEJ GORĄCY KONCERT TEJ ZIMY!  19 GRUDNIA 2026 Klub Narraganset – pl. Komuny Paryskiej 5A\, ŁódźPo raz kolejny scena Narraganset zapłonie od latynoskich rytmów! Już 19 grudnia wystąpi u nas jedyny i niepowtarzalny  Skolim  – artysta\, którego hity śpiewa dziś cała Polska!Przygotujcie się na noc pełną tańca\, emocji i niesamowitej energii!„Wyglądasz Idealnie”\, „Kiss Me Baby”\, „Temperatura” i wiele innych hitów zabrzmi NA ŻYWO podczas jednego z najbardziej wyczekiwanych koncertów tej zimy! SKOLIM ponownie wraca do Narraganset\, aby rozgrzać parkiet do czerwoności i stworzyć razem z Wami klimat prawdziwego latino party! To będzie noc pełna świateł\, gorących rytmów i niezapomnianych emocji do samego rana! Co Was czeka? Koncert LIVE Gorący klimat latino Impreza do białego rana Największe hity SKOLIMA Niezapomniana atmosfera i energia! BILETY – I\, II i III PULA: I pula do 22:00 – 40 zł II pula do 23:00 – 60 zł III pula po 23:00 – 80 zł Start imprezy: 21:00 Koncert około 1:00 w nocy Rezerwujcie datę już teraz i wpadajcie na najbardziej gorącą imprezę grudnia w Narraganset!
+URL:https://plasterlodzki.pl/wydarzenia/czwartkowe-karaoke-z-bartkiem/
+LOCATION:Narraganset\, Plac Komuny Paryskiej 5A\, Łódź\, łódzkie
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T210000
 DTEND;TZID=Europe/Warsaw:20270107T220000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10050998-1799355600-1799359200@plasterlodzki.pl
@@ -521,7 +586,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270108T200000
 DTEND;TZID=Europe/Warsaw:20270108T233000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20230810T121912Z
 LAST-MODIFIED:20261030T105724Z
 UID:10051018-1799438400-1799451000@plasterlodzki.pl
@@ -534,7 +599,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270109T200000
 DTEND;TZID=Europe/Warsaw:20270109T233000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20230810T121912Z
 LAST-MODIFIED:20261030T105724Z
 UID:10051019-1799524800-1799537400@plasterlodzki.pl
@@ -547,7 +612,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270110T180000
 DTEND;TZID=Europe/Warsaw:20270110T213000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20260327T104144Z
 LAST-MODIFIED:20260327T104144Z
 UID:10047635-1799604000-1799616600@plasterlodzki.pl
@@ -560,7 +625,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270112T190000
 DTEND;TZID=Europe/Warsaw:20270112T203000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20250717T091207Z
 LAST-MODIFIED:20261030T145706Z
 UID:10042437-1799780400-1799785800@plasterlodzki.pl
@@ -573,7 +638,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T210000
 DTEND;TZID=Europe/Warsaw:20270114T220000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10050999-1799960400-1799964000@plasterlodzki.pl
@@ -586,7 +651,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270115T190000
 DTEND;TZID=Europe/Warsaw:20270115T230000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20221118T094642Z
 LAST-MODIFIED:20261030T120835Z
 UID:10028805-1800039600-1800054000@plasterlodzki.pl
@@ -599,7 +664,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270116T200000
 DTEND;TZID=Europe/Warsaw:20270116T220000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20260130T134631Z
 LAST-MODIFIED:20261113T115427Z
 UID:10045469-1800129600-1800136800@plasterlodzki.pl
@@ -612,7 +677,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270116T210000
 DTEND;TZID=Europe/Warsaw:20270116T235900
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20221118T124739Z
 LAST-MODIFIED:20260710T085449Z
 UID:10028900-1800133200-1800143940@plasterlodzki.pl
@@ -625,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20261030T152724Z
 LAST-MODIFIED:20261030T152724Z
 UID:10051224-1800489600-1800575999@plasterlodzki.pl
@@ -638,7 +703,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T190000
 DTEND;TZID=Europe/Warsaw:20270121T200000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20220514T182245Z
 LAST-MODIFIED:20261113T115446Z
 UID:10027658-1800558000-1800561600@plasterlodzki.pl
@@ -651,7 +716,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T210000
 DTEND;TZID=Europe/Warsaw:20270121T220000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10051000-1800565200-1800568800@plasterlodzki.pl
@@ -664,7 +729,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20261030T152748Z
 LAST-MODIFIED:20261030T152748Z
 UID:10051225-1800576000-1800662399@plasterlodzki.pl
@@ -677,7 +742,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270123T190000
 DTEND;TZID=Europe/Warsaw:20270123T210000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20250908T124920Z
 LAST-MODIFIED:20260508T094442Z
 UID:10043092-1800730800-1800738000@plasterlodzki.pl
@@ -690,7 +755,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270123T190000
 DTEND;TZID=Europe/Warsaw:20270123T210000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20260426T113510Z
 LAST-MODIFIED:20260426T113510Z
 UID:10048249-1800730800-1800738000@plasterlodzki.pl
@@ -703,7 +768,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20261030T152922Z
 LAST-MODIFIED:20261030T152922Z
 UID:10051227-1800748800-1800835199@plasterlodzki.pl
@@ -716,7 +781,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20261030T152605Z
 LAST-MODIFIED:20261030T152605Z
 UID:10051222-1800921600-1801007999@plasterlodzki.pl
@@ -729,7 +794,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T210000
 DTEND;TZID=Europe/Warsaw:20270128T220000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071705
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10051001-1801170000-1801173600@plasterlodzki.pl
@@ -742,7 +807,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071706
 CREATED:20261030T152635Z
 LAST-MODIFIED:20261030T152635Z
 UID:10051223-1801180800-1801267199@plasterlodzki.pl
@@ -755,7 +820,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270130T180000
 DTEND;TZID=Europe/Warsaw:20270130T223000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071706
 CREATED:20260321T103217Z
 LAST-MODIFIED:20261113T130239Z
 UID:10038685-1801332000-1801348200@plasterlodzki.pl
@@ -768,7 +833,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270130T180000
 DTEND;TZID=Europe/Warsaw:20270130T193000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071706
 CREATED:20250629T081124Z
 LAST-MODIFIED:20260603T100401Z
 UID:10041677-1801332000-1801337400@plasterlodzki.pl
@@ -781,7 +846,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270131T180000
 DTEND;TZID=Europe/Warsaw:20270131T190000
-DTSTAMP:20261204T071706
+DTSTAMP:20261205T071706
 CREATED:20260426T113544Z
 LAST-MODIFIED:20260426T113544Z
 UID:10048250-1801418400-1801422000@plasterlodzki.pl
