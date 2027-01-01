@@ -15,617 +15,19 @@ BEGIN:DAYLIGHT
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
 TZNAME:CEST
-DTSTART:20260329T010000
+DTSTART:20270328T010000
 END:DAYLIGHT
 BEGIN:STANDARD
 TZOFFSETFROM:+0200
 TZOFFSETTO:+0100
 TZNAME:CET
-DTSTART:20261025T010000
+DTSTART:20271031T010000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261201T173000
-DTEND;TZID=Europe/Warsaw:20261201T190000
-DTSTAMP:20261201T071703
-CREATED:20250717T091406Z
-LAST-MODIFIED:20261113T160421Z
-UID:10051690-1796146200-1796151600@plasterlodzki.pl
-SUMMARY:Artur Rojek
-DESCRIPTION:Jesienią Artur Rojek wyruszy w trasę koncertową „Chciałbym urodzić się żeby latałem Tour 2026”\, obejmującą siedem miast i najważniejsze sale koncertowe w Polsce. Intrygujący tytuł trasy nie jest przypadkowy\, to słowa wypowiedziane przez młodszego syna artysty\, które poruszyły go na tyle mocno\, że wytatuował je sobie na ciele. \nTo zdanie jest z pozoru nieporadne\, wypowiedziane przez kilkuletnie dziecko\, ale mieści w sobie jedne z najważniejszych życiowych potrzeb\, jak przekraczanie własnych słabości czy nieograniczonej wolności – opowiada Artur Rojek.
-URL:https://plasterlodzki.pl/wydarzenia/brel-le-spectacle/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T233000
-DTSTAMP:20261201T071703
-CREATED:20230224T103055Z
-LAST-MODIFIED:20261030T120719Z
-UID:10030251-1796148000-1796167800@plasterlodzki.pl
-SUMMARY:NILE + goście
-DESCRIPTION:Underworld Europe Tour 2026NILE + goście01.12.2026 (wtorek)ŁódźBrowar Warkot\nMassive Music zaprasza na koncert legendy technicznego death metalu NILE w łódzkim Browarze Warkot. Bilety już w sprzedaży!\nNILE – death metal\, USAZespół Karla Sandersa wyznaczył nową jakość w death metalu w latach 90. Po ponad ćwierćwieczu od spektakularnego debiutu\, są niezmiennie w świetnej formie. Ostatni album grupy – “The Underworld Awaits Us All” – to ich firmowe połączenie technicznego death metalu z egipskimi inspiracjami.\nLink YT: https://www.youtube.com/watch?v=99KHIkENKBM Link FB: https://www.facebook.com/nilecatacombs\n\nPrzed Nile wystąpią: REDSPHERE (Francja)\, ORECUS (Szwecja) oraz INTREPID (Estonia).\nBilety:130 zł – przedsprzedaż (137\,80 zł z opłatą Eventim)150 zł – w dniu koncertu\n Eventim: https://www.eventim.pl/…/nile-goscie-underworld-europe…/
-URL:https://plasterlodzki.pl/wydarzenia/bmc-lodz23/
-LOCATION:Klubopiwiarnia\, Narutowicza 7/9\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261201T190000
-DTEND;TZID=Europe/Warsaw:20261201T203000
-DTSTAMP:20261201T071703
-CREATED:20221202T185418Z
-LAST-MODIFIED:20261030T105612Z
-UID:10029165-1796151600-1796157000@plasterlodzki.pl
-SUMMARY:Dom o Zielonych Progach
-DESCRIPTION:Z ogromną radością zapraszamy na nasz koncert do ŁODZI -Ballady z gór\, w którym będziecie mieli okazję wysłuchać wielu starszych piosenek jak i zupełnie nowych W tym roku mamy 25 lecie zespołu\, choć niektórzy twierdzą\, ze 25 lecie mamy za rok równolegle z YAPĄ  Zapraszamy\, 01 grudnia 2026 roku\, o godzinie 19:00 wszystkich miłośników dobrej muzyki na koncert do kultowego Keja PubPodczas koncertu zaprezentujemy między innymi poezję śpiewaną do wierszy Kazimierza Węgorza\, Jerzego Harasymowicza\, Wiesławy Kwinto-Koczan\, ale także własne kompozycje. Zespół wystąpi w trio.Od samego początku filarem grupy jest Wojtek Szymański – kompozytor\, gitarzysta i wokalista\, obdarzony ogromną charyzmą i wrażliwością na dobry tekst\, który umiejętnie wzbogaca swoją muzyką. Wraz z nim na scenie usłyszymy Bartosza Peltona Zalewskiego\, który także tworzy własne kompozycje muzyczne do autorskich tekstów i wspomnianych już na początku poetów.Ba kontrabasie będzie im towarzyszył Marcin Chatys.a an wiolonczeli Jagienka Klecha.Dom o Zielonych Progach jest grupą dojrzałych muzyków\, mających na koncie setki koncertów\, udział w licznych festiwalach i przeglądach. Zespół wydał pięć autorskich płyt. Swoje piosenki nagrywał też na każdym z dziesięciu wydanych krążków z serii „W górach jest wszystko\, co kocham…”. Jedno się nie zmieniło: wciąż\, jak przed dwudziestu laty\, chodzą po górach. Wciąż można ich spotkać na minikoncertach w schroniskach i bacówkach lub gdzieś przy ognisku. Miłość do gór słychać w każdej ich piosence.Planowany czas trwania koncertu: 90 minut._______________________________________Ceny biletów:99 złotych – I pula biletów\nLINK do biletów: https://bilety.io/z59RX
-URL:https://plasterlodzki.pl/wydarzenia/z-dna-szuflady/
-LOCATION:Keja Pub\, Kopernika 46\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261201T203000
-DTEND;TZID=Europe/Warsaw:20261201T220000
-DTSTAMP:20261201T071703
-CREATED:20261113T160330Z
-LAST-MODIFIED:20261113T160410Z
-UID:10051691-1796157000-1796162400@plasterlodzki.pl
-SUMMARY:Artur Rojek
-DESCRIPTION:Jesienią Artur Rojek wyruszy w trasę koncertową „Chciałbym urodzić się żeby latałem Tour 2026”\, obejmującą siedem miast i najważniejsze sale koncertowe w Polsce. Intrygujący tytuł trasy nie jest przypadkowy\, to słowa wypowiedziane przez młodszego syna artysty\, które poruszyły go na tyle mocno\, że wytatuował je sobie na ciele. \nTo zdanie jest z pozoru nieporadne\, wypowiedziane przez kilkuletnie dziecko\, ale mieści w sobie jedne z najważniejszych życiowych potrzeb\, jak przekraczanie własnych słabości czy nieograniczonej wolności – opowiada Artur Rojek.
-URL:https://plasterlodzki.pl/wydarzenia/artur-rojek/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261203T190000
-DTEND;TZID=Europe/Warsaw:20261203T210000
-DTSTAMP:20261203T071704
-CREATED:20221118T131649Z
-LAST-MODIFIED:20261113T123351Z
-UID:10028928-1796324400-1796331600@plasterlodzki.pl
-SUMMARY:Caryna
-DESCRIPTION:Łukasz Nowak\nWokalista\, gitarzysta\, autor tekstów\, lektor filmowy\, animator kultury i konferansjer. Założyciel oraz lider zespołu Caryna. Twórca i współtwórca wielu programów muzycznych.\nAdam Marańda\nSkrzypek\, mandolinista i gitarzysta. Absolwent zespołu szkół muzycznych im. Stanisława Moniuszki w Łodzi. Członek Grupy Caryna oraz projektu folkowego Oreada.\nPiotr Kołsut\nOperator gitar różnego rodzaju. Gitarzysta posługujący się techniką fingerstyle. Znany jest ze swojej wcześniej działalności w zespole Przejście.\nProgram\nW programie znajdziemy „pieśni ludzi drogi”\, piosenki autorskie Łukasza Nowaka i Gabi Guni\, tłumaczenia zagranicznych piosenek folkowych oraz aranżacje najpiękniejszych\, starannie wyselekcjonowanych utworów muzycznych. Niezwykły kontakt z publicznością oraz umiejętności muzyków sprawiają\, że koncerty Caryny na długo zapadają w pamięć.\nBilety w cenie 50 złKupbilecik.plBiletyna.plTawerna Keja\nRezerwacje: Krzysztof Zendeł�609-152-420krzychkeja@poczta.onet.pl
-URL:https://plasterlodzki.pl/wydarzenia/lek-grotowski/
-LOCATION:Keja Pub\, Kopernika 46\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261203T200000
-DTEND;TZID=Europe/Warsaw:20261203T220000
-DTSTAMP:20261203T071704
-CREATED:20221118T092912Z
-LAST-MODIFIED:20261030T143510Z
-UID:10028783-1796328000-1796335200@plasterlodzki.pl
-SUMMARY:Naviband
-DESCRIPTION:BYВялікі сольны канцэрт найлепшых песень NAVIBAND.Адчуйце ўнікальнае гучанне і шчырую\, неверагодную атмасферу жывога выступу!NAVIBAND гэта музычная сумесь індзі\, электронікі і аўтэнтычных беларускіх матываў.Светлыя\, пазнавальныя галасы і папулярныя мелодыі пераплятаюцца з фальклорнымі матывамі – ад эмацыйных вакальных амбіентаў да меладычных поп-кампазіцый.На канцэртах NAVIBAND заўсёды пануе атмасфера кахання\, блізкасці і еднасці.Дзецям да 10 гадоў уваход вольны.\nPLWielki solowy koncert największych przebojów NAVIBAND.Poczuj wyjątkowe brzmienie\, szczere teksty i niezwykłą energię występu na żywo!NAVIBAND to muzyczna mieszanka indie\, elektroniki oraz autentycznych białoruskich brzmień.Jasne\, charakterystyczne głosy i chwytliwe popowe melodie przeplatają się z folkowymi motywami – od emocjonalnych\, wokalnych ambientów po melodyjne kompozycje popowe.Na koncertach NAVIBAND zawsze panuje atmosfera miłości\, bliskości i jedności.Dzieci do 10 roku życia mają wstęp bezpłatny
-URL:https://plasterlodzki.pl/wydarzenia/glasspop-kisu-min/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261203T210000
-DTEND;TZID=Europe/Warsaw:20261203T220000
-DTSTAMP:20261203T071704
-CREATED:20221202T161122Z
-LAST-MODIFIED:20261030T101025Z
-UID:10050993-1796331600-1796335200@plasterlodzki.pl
-SUMMARY:Czwartkowe\, Jazzowe Jam Session
-DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
-URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2026-12-03/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261204T190000
-DTEND;TZID=Europe/Warsaw:20261204T210000
-DTSTAMP:20261204T071705
-CREATED:20260821T124235Z
-LAST-MODIFIED:20260821T124235Z
-UID:10039619-1796410800-1796418000@plasterlodzki.pl
-SUMMARY:THE BEST OF MOŻDŻER DANIELSSON FRESCO
-DESCRIPTION:Od 21 lat Trio Możdżer Danielsson Fresco zachwyca publiczność na całym świecie\, udowadniając\, że muzyka nie zna granic. Trzech wybitnych wirtuozów – fortepianu\, kontrabasu i perkusjonali – stworzyło wyjątkowy zespół\, którego brzmienie jest niepowtarzalne i wymyka się wszelkim muzycznym definicjom. Ich twórczość to fascynujące połączenie jazzu\, muzyki klasycznej\, etnicznej oraz improwizacji. Każdy koncert jest muzyczną podróżą przez różne kultury\, tradycje i emocje\, podczas której artyści odkrywają przed słuchaczami nowe przestrzenie dźwięku i wyobraźni. \nTrio zapisało się również w historii muzyki\, nagrywając album BEAMO z wykorzystaniem pierwszego na świecie akustycznego fortepianu dekafonicznego – innowacyjnego instrumentu otwierającego zupełnie nowe możliwości brzmieniowe. To kolejny dowód na ich nieustanną potrzebę poszukiwania nowych środków wyrazu i przekraczania granic muzyki. \nTrasa koncertowa THE BEST OF to wyjątkowy\, przekrojowy program prezentujący najpiękniejsze i najbardziej cenione utwory z dotychczasowych wspólnych projektów tria. To muzyczne podsumowanie 21 lat artystycznej współpracy – pełne niezapomnianych kompozycji\, improwizacji i charakterystycznego brzmienia\, które od lat zachwyca słuchaczy na całym świecie. \nSpotkanie Leszka Możdżera\, Larsa Danielssona i Zohara Fresco to spotkanie trzech niezwykłych osobowości artystycznych\, których wspólna wrażliwość\, mistrzostwo i odwaga w eksperymentowaniu stworzyły jeden z najbardziej cenionych zespołów współczesnej sceny jazzowej. Od ponad dwóch dekad ich koncerty są niezapomnianym doświadczeniem –\npełnym emocji\, wirtuozerii i dźwięków\, które pozostają z publicznością na długo po wybrzmieniu ostatniej nuty.
-URL:https://plasterlodzki.pl/wydarzenia/plebiscyt-energia-kultury-2/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261204T190000
-DTEND;TZID=Europe/Warsaw:20261204T220000
-DTSTAMP:20261204T071705
-CREATED:20231018T135944Z
-LAST-MODIFIED:20261113T121403Z
-UID:10031977-1796410800-1796421600@plasterlodzki.pl
-SUMMARY:Tabu
-DESCRIPTION:Najwyższa pora ogłosić naszą jesienną trasę klubową! \nW tym roku mija dokładnie 20 lat od wydania naszego debiutanckiego albumu „Jednosłowo”. Z tej okazji ruszamy w trasę „20 Jednosłowo Tour”\, podczas której po raz pierwszy od wielu lat zagramy ten album w całości – od „Daptro” aż po „Jednosłowo”.\nPonad dwie dekady temu wszystko się zaczęło. Jesienią wracamy do utworów\, od których rozpoczęła się historia Tabu. \n\nOczywiście nie zabraknie również naszych największych bangerów z późniejszych płyt.
-URL:https://plasterlodzki.pl/wydarzenia/natalia-przybysz/
-LOCATION:Klub Scenografia\, Zachodnia 81/83\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261204T200000
-DTEND;TZID=Europe/Warsaw:20261204T233000
-DTSTAMP:20261204T071705
-CREATED:20260304T205606Z
-LAST-MODIFIED:20261030T123334Z
-UID:10039502-1796414400-1796427000@plasterlodzki.pl
-SUMMARY:Akwizgram // KROMLEH // Rites of Fall // FUGAVIT (video)
-DESCRIPTION:Cyrk Pod Zielonym Xiężycem\, Akwizgram\, Kromleh\, Rites of Fall i Fugavit zapraszają na koncert.\n==\nAkwizgram to jednoosobowy projekt muzyczny z Łodzi\, działający od 2018 roku. Swoją muzykę wydawał nakładem polskich oficyn\, takich jak enjoy life i glamour.label\, oraz irlandzkiego Fort Evil Fruit. Rozwija autorski język\, czerpiąc inspiracje od dungeon synthu\, black metalu\, hip-hopu po ambient dub\, pozostając poza prostymi gatunkowymi definicjami. Jego twórczość eksploruje obszary zatartych wspomnień\, hipnagogii oraz mitu\, budując gęste\, oniryczne pejzaże dźwiękowe. Obecnie pracuje nad dwoma albumami.\nhttps://linktr.ee/akwizgram\n==\nRites of Fall to elektroniczny projekt Bartka Kuszewskiego – organiczne brzmienia i dubowa przestrzeń mieszają się z brudnym i ciężkim brzmieniem.\nRites of Fall Bandcamp:https://ritesoffall.bandcamp.com\nRites of Fall Instagram:https://www.instagram.com/ritesoffall\n==\nFUGAVIT to audiowizualne przedsięwzięcie Ernesta Ziemianowicza. Tworzy narracyjne obrazy na styku video mappingu i instalacji artystycznych.\nRazem z Rites of Fall tworzą audiowizualny projekt “Into the Well”.Na tym wydarzeniu zaświeci również do KROMLEH.\nFUGAVIT Instagram:https://www.instagram.com/fugavit_ernest\n„Into the Well”:https://youtu.be/tNtOATDf58Q\n==\nCromlech (słowo pochodzenia celtyckiego\, oznaczające „wygięty kamień”) to megalityczne głazy stawiane w neolicie i epoce brązu na planie okręgu w pozycji pionowej. Taki „kamienny krąg” miał często przeznaczenie kultowe lub był wykorzystywany jako obserwatorium astronomiczne.\nKromleh to również eksperymentalny projekt\, badający praktykę dronomorficznych\, mikrotonowych czy harmonicznych form\, powstających przy użyciu liry korbowej\, której towarzyszy repetytywna perkusja. Koło raz zatoczone\, w innym miejscu znalezione…\ndrone/folk\, impro jazz?\, noise\, tribal\, kraut\nKROMLEH Bandcamp:https://kromleh.bandcamp.com/album/na-komary\n—\nCyrk Pod Zielonym XiężycemRewolucji 1905 roku 10/nr 1004.12.2026r.Start: 20:00sugerowana wrzutka 40zł
-URL:https://plasterlodzki.pl/wydarzenia/szkice-w-cyrku-4-5/
-LOCATION:Cyrk Pod Zielonym Xiężycem\, Próchnika 1\, Łódź\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261204T200000
-DTEND;TZID=Europe/Warsaw:20261204T233000
-DTSTAMP:20261204T071705
-CREATED:20230101T180406Z
-LAST-MODIFIED:20261030T143144Z
-UID:10029653-1796414400-1796427000@plasterlodzki.pl
-SUMMARY:Zenek Grabowski
-DESCRIPTION:Już do Was leci! Zenek Grabowski z gitarą akustyczną rozbawi\, wzruszy i rozkręci pogo. Wraz ze swoim akustycznym składem zagra utwory z płyty „I tak będę skakać!” i nie tylko!\n„Akustyczna Domóweczka” to cykl koncertów\, na którym usłyszycie mnóstwo utworów z przekroju twórczości Zenka w wersji akustycznej.\nWpadajcie na to bliskie spotkanie w atmosferze domówki. To trzeba zobaczyć i przeżyć NA ŻYWO!\nI pula biletów – 70 PLN + opłaty serwisowe (do 1.11.2026)II pula biletów – 80 PLN + opłaty serwisowe (do dnia poprzedzającego dzień koncertu)Bilety w dniu koncertu – 90 PLN\nBilety już dostępne w KupBilecik\, Stage24 oraz wkrótce w Ticketmaster.\nwejście – 19:00koncert – 20:00-21:40\nSkład:Zenek Grabowski – wokal\, gitara akustycznaKrzysztof Pala – wiolonczelaOlga Mielczarkowska – pianoMichał „Mrufka” Jędras – perkusja\n✯✯✯ zenek grabowski ✯✯✯Zenek Grabowski to jeden z najbardziej zapracowanych twórców polskiej sceny niezależnej. Z wykształcenia psycholog\, muzykę wybrał jako swoją drogę życia. Nie trzyma się kurczowo żadnej kategorii i chętnie zaskakuje formą. W jego twórczości przeważa ciężkie gitarowe granie\, ale równie ważne są bezpośredni język\, psychologiczne spojrzenie na człowieka\, wrażliwość\, humor i swoboda sięgania po zupełnie różne środki wyrazu. Potrafi mówić o trudnych rzeczach bez patosu\, a o dobrych bez lukrowania rzeczywistości.\nOd 1997 roku pisze piosenki i wydaje płyty własnym sumptem. W wieku 15 lat założył zespół Kabanos\, któremu przewodził przez 21 lat. Dziś tworzy i koncertuje pod własnym szyldem\, konsekwentnie pozostając artystą niezależnym zarówno wydawniczo\, jak i twórczo.\nMa na koncie 12 solowych albumów\, wśród których największą popularność zdobyły „O!”\, „Darmowe Przytulasy” i obie części „Rezyliencji”\, a także „Jeszcze Raz to Samo”\, zbiór coverów będących hołdem dla polskiej muzyki. 13 lutego 2027 roku ukaże się jego trzynasty solowy album „44”\, promowany singlami „Rzeka”\, „Polowanie na czarownicę”\, „Lampa w ciemności”\, „Cisza” oraz „Niebieska iskra”\, utworem będącym owocem współpracy z zespołem Cronica.
-URL:https://plasterlodzki.pl/wydarzenia/antyrefleks-the-basshoppers/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261204T203000
-DTEND;TZID=Europe/Warsaw:20261204T220000
-DTSTAMP:20261204T071705
-CREATED:20221202T185732Z
-LAST-MODIFIED:20261113T121744Z
-UID:10029171-1796416200-1796421600@plasterlodzki.pl
-SUMMARY:Rusty Pine & Lili Fontelli
-DESCRIPTION:Iron Horse\, Łódź 4/12/2026 20:30\, bramki 19:30 Bilety: 30 zł w przedsprzedaży\, 40 zł w dniu koncertu.https://kbq.pl/226100\nPrzeżyjcie wyjątkowy wieczór z jednym z najciekawszych zespołów polskiej sceny bluesowo‑rockowej! Wejdźcie w ich świat\, w którym rock’n’roll łączy się z bluesem i psychodeliczną nutą\, przywołując echa lat 60. i 70.\nRusty PineRusty Pine nawiązuje do dźwięków legend takich jak Breakout\, Fleetwood Mac\, czy The Rolling Stones\, tworząc jednak własne\, unikalne brzmienie. Całość napędza oryginalna gra Krzysztofa Zagajewskiego – gitarzysty\, którego charakterystyczne riffy są esencją blues-rock’n’rollowej energii zespołu. Jego siostra\, Kasia Zagajewska\, odpowiada za pełne emocji teksty oraz mocny wokal\, który prowadzi słuchaczy przez jej refleksyjne opowieści. Rytmiczny fundament Rusty Pine tworzą Tomasz Gąsowski na basie oraz Tomasz Zagórski na perkusji.\nW ich dorobku znajdują się EP „Gdzie jest mój dom?” (2024) oraz album „Rusty Pine” (2025)\, nagrywane w duchu naturalności i koncertowej energii – często „na setkę”. Ich płyty to podróż do miejsca\, gdzie szczerość muzyki spotykaja się z brzmieniami odwołującymi się do tradycji\, ale brzmiącymi zupełnie świeżo. Zespół został ciepło przyjęty i zebrał świetne opinie na takich festiwalach jak Breakout Days\, Las\, Woda & Blues\, Otwock Blues Bazar czy Był Sobie Blues.\nOsiągnięcia zespołu:– I miejsce na Breakout Days 2024 (z nagrodą dla najlepszego gitarzysty)– I miejsce na Festiwalu Las\, Woda & Blues 2025– I miejsce w przeglądzie „Wszyscy Śpiewamy na Rockowo” 2025 (oraz nagrody towarzyszące)– Wyróżnienie w konkursie RAWA Blues Festival– Support Patrycji Markowskiej podczas trasy „Obłęd Tour 2025”– Tytuł regionalnej Osobowości Roku 2025\nSkład:Kasia Zagajewska – śpiew\, muzyka\, tekstyKrzysztof Zagajewski – gitara\, muzyka\, produkcjaTomasz Zagórski – perkusjaTomek Gąsowski – bas\n Rusty Pine – Pustka: https://youtu.be/LYTq_x8fpZg Rusty Pine – Dziewczyno (live): https://youtu.be/e-C6YZsFcrk\nLili Fontelliłódzki zespół zapoczątkowany pod koniec lat 90’ pod nazwą GRENDEL\, reaktywowany po 25 latach. Skład zespołu aktualnie tworzą Monika (śpiew)\, Kula (gitara)\, Usiel (bas) i Kornel (perkusja). Muzyka zespołu\, to brzmienia mocno osadzone w bogatej tradycji łódzkiej sceny rockowej.
-URL:https://plasterlodzki.pl/wydarzenia/sylwestrowa-domowka-w-ironie/
-LOCATION:Iron Horse\, Tuwima 16 / róg Sienkiewicza\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261205T180000
-DTEND;TZID=Europe/Warsaw:20261205T230000
-DTSTAMP:20261205T071704
-CREATED:20260327T104006Z
-LAST-MODIFIED:20260327T104006Z
-UID:10047632-1796493600-1796511600@plasterlodzki.pl
-SUMMARY:Zadzwońcie po Milicję!
-DESCRIPTION:ZADZWOŃCIE PO MILICJĘ!\nKoncert z klimatem czasów PRL\, upamiętniający okres stanu Wojennego i pierwsze wolne wybory w Polsce zawita do Atlas Areny po raz drugi!  \n5.12.2026 ATLAS ARENA ŁÓDŹ\nGODZINA 18:00 \nKoncert największych polskich gwiazd rocka z klimatem PRL-u\, upamiętniający okres stanu wojennego i pierwsze wolne wybory w Polsce. Koncert jest hołdem dla wszystkich\, którzy w latach 70’ i 80’ odważyli się głośno mówić i działać na rzecz wolnej Polski. Ten wieczór\, to również wyjątkowa muzyczna gala ambasadorów tamtych czasów\, których energia dodała z pewnością inspiracji i siły dalszym przemianom społecznym. \nNa scenie wystąpią zespoły ze swoimi największymi przebojami z tamtych lat:\n– IRA\n– Big Cyc\n– Sztywny Pal Azji\n– Chłopcy z Placu Broni\n– Róże Europy\n– Wanda i Banda \nTemu wyjątkowemu wydarzeniu towarzyszyć będą unikalne filmy\, zdjęcia i  materiały pochodzące z archiwów IPN\, WFDiF oraz Narodowego Archiwum Cyfrowego. Wszystko wyświetlone na wielkim kinowym ekranie LED. \nKoncert trwa blisko 4\,5 godziny. \nBilety: https://visualproduction.pl/koncert-zadzwoncie-po-milicje-lodz/ \n 
-URL:https://plasterlodzki.pl/wydarzenia/zadzwoncie-po-milicje-2/
-LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261205T190000
-DTEND;TZID=Europe/Warsaw:20261205T233000
-DTSTAMP:20261205T071704
-CREATED:20221202T211130Z
-LAST-MODIFIED:20260814T115801Z
-UID:10029261-1796497200-1796513400@plasterlodzki.pl
-SUMMARY:HELLHAIM X ICON X WISHFULLAND X THE DEAD HEARTS
-DESCRIPTION:Impreza dla fanów mocnego metalowego uderzenia!\nJuż 5 grudnia 2026 roku zapraszamy do Łodzi\, do klubu Wooltura!\nTam zagrają:\nHELLHAIM:Gra jadowity i energetyczny heavy/speed metal\, który sięga również po dokonania sceny thrash\, black i death metalowej. Wszem i wobec znani są z żywiołowych koncertów oraz niecodziennego anturażu wszechobecnych czaszek\, łącząc na scenie elementy misterium z powrotem do surowych korzeni muzyki metalowej.\n——————————————-ICON:Formacja\, w której twórczości znajdziecie ogromną dawkę porządnego rockowego brzmienia. Soczyste riffy\, energiczne tempo\, mnóstwo harmonii gitarowych\, solówki\, chwytliwe melodie i energetyczny kawał mocnego\, rockowego wokalu.W 2025 roku powstał teledysk do utworu „Faraon” rozpoczynający nowy etap w życiu zespołu\, a w 2026 ukazała się płyta „Faraon”\, która udowadnia\, że ICON to grupa nie ograniczająca się do jednego stylu.Zespół ICON pracuje nad nowym materiałem do kolejnej płyty\, która ukaże bardziej progresywne oblicze zespołu. Niektórych utworów można posłuchać przedpremierowo na żywo.\n Faraon:https://youtu.be/7E9a-s0d4Nc?si=sSCZ20E7fFMLwIgSSumienie:https://youtu.be/6oSHfTXjvIU?si=mX5NFM24uyWGdwIg Spotify:https://open.spotify.com/artist/4HfpIBlWkdnC39GpUPo6ZG… Facebook:https://www.facebook.com/ICON2010 Instagram:https://www.instagram.com/icon.band/ YouTube:https://youtube.com/@zespolicon\n——————————————-WISHFULLAND:To grupa muzyków rozsianych po całej Polsce\, których łączy zamiłowanie do ciężkiej muzyki\, szeroko pojętej fantastyki i gier. W obecnym składzie grają od 2021. Ich twórczość inspirowana jest m.in. DragonForce\, Rhapsody of Fire czy Gloryhammer\, ale także muzyką symfoniczną\, elektroniczną i popularną. Mają na koncie koncerty w kilku miastach Polski oraz występy na Rusted Axe Festival i Polandrock 2024 na scenie Motopolanki.Wydali dwa single: „Flight of the Android” (2024) z gościnnym udziałem szwedzkiego wokalisty Johanna Frykholma oraz „Cybernetic Times” (2025)\, w którym połączono brzmienia symfoniczne z nowoczesną elektroniką.Słuchając ich utworów przeniesiecie się do fantastycznych światów wcielając się w heroicznych bohaterów\, których przeznaczeniem jest walka ze złem i ukazanie ludzkości promyka nadziei na lepsze jutro. Po ich koncercie będą Wam wypadać na kościach same 20-tki!Wishfulland w swoim repertuarze posiada wiele autorskich utworów\, których część zostanie umieszczona na ich debiutanckim albumie (kiedyś xD).\n Cybernetic Times:https://youtu.be/3MYvTiGFmcY?si=AFa5pxQDhwyFwoFo Flight of the Android:https://youtu.be/Jw3xQ4BePgI?si=mbANCv7fw0D9sPLB Spotify:https://open.spotify.com/artist/4ho6OsOBUnaQ8OlCqk9gUM… Facebook:https://www.facebook.com/wishfullandband Instagram:https://www.instagram.com/wishfullandband/ YouTube:https://www.youtube.com/@wishfullandband\n——————————————-THE DEAD HEARTS:The Dead Hearts to polski zespół rockowy wywodzący się z Lublina\, powstały pod koniec 2020 roku z inicjatywy gitarzysty Damiana Lipińskiego. Od początku działalności grupie przyświecał jeden cel: tworzyć muzykę opartą na szczerości emocji\, mocnym gitarowym fundamencie i autentycznym przekazie\, bez stylistycznych kompromisów.\nZespół stopniowo budował swoją tożsamość artystyczną poprzez intensywne próby\, zmiany składu oraz konsekwentne poszukiwanie własnego brzmienia. Przełomowym momentem było wydanie pierwszej demówki „For What May Never Come” na początku 2024 roku\, która wyznaczyła kierunek dalszego rozwoju i otworzyła drogę do regularnej działalności koncertowej.\n14 listopada 2025 roku\, ukazał się debiutancki album długogrający zespołu zawierający 12 utworów. Materiał został nagrany w dużej mierze w duchu DIY\, co przełożyło się na autentyczne\, szczere i selektywne brzmienie.\nMuzyka The Dead Hearts czerpie z alternatywnego metalu\, post-grunge’u i rocka alternatywnego\, nawiązując do estetyki przełomu lat 90. i 2000.\, jednocześnie zachowując współczesną energię i osobisty charakter. Ich utwory łączą ciężkie\, nisko strojone riffy z melodyjnymi refrenami oraz narracyjnymi\, introspektywnymi tekstami poruszającymi tematy samotności\, straty\, lęku\, relacji międzyludzkich i wewnętrznych konfliktów.\n Spotify:https://open.spotify.com/artist/2s9mLTL8FL7NWqACzxXrwO Web:https://www.thedeadhearts.pl/ LinkTree:https://linktr.ee/thedeadhearts YouTube:https://www.youtube.com/@TheDeadHeartsPL
-URL:https://plasterlodzki.pl/wydarzenia/mexyk/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261205T200000
-DTEND;TZID=Europe/Warsaw:20261205T230000
-DTSTAMP:20261205T071704
-CREATED:20221202T185543Z
-LAST-MODIFIED:20261113T123409Z
-UID:10029168-1796500800-1796511600@plasterlodzki.pl
-SUMMARY:Samokhin Band
-DESCRIPTION:SAMOKHIN BAND – koncert w Keja PubJazz\, funk\, ska\, stary\, dobry rock’n’roll i wschodni folk podane z mocnym rockowym brzmieniem. Do tego kozacka charyzma i energia\, która nie pozwala usiedzieć w miejscu!SAMOKHIN BAND to ponad 3000 koncertów w kraju i za granicą oraz 4 wydane albumy\, a kolejna płyta właśnie powstaje. Zespół występował jako support przed Joe Cockerem\, The Blues Brothers i zespołem Leningrad. Jest też zwycięzcą Festiwalu im. Włodzimierza Wysockiego.Przyjdź i poczuj tę energię na żywo! [data]\, godz. [godzina] Keja Pub\, [adres] Bilety: 50/60 zł Rezerwacje: tel. 609 152 420
-URL:https://plasterlodzki.pl/wydarzenia/pokoncertowe-after-party-w-tawernie-keja/
-LOCATION:Keja Pub\, Kopernika 46\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261205T210000
-DTEND;TZID=Europe/Warsaw:20261205T230000
-DTSTAMP:20261205T071704
-CREATED:20221202T161347Z
-LAST-MODIFIED:20261113T120722Z
-UID:10029109-1796504400-1796511600@plasterlodzki.pl
-SUMMARY:Midnight Express
-DESCRIPTION:Zapraszamy na magiczny wieczór przy koktajlu z muzyką na żywo!!Usiądź z nami i daj się porwać w fascynującą muzyczną podróż pełną rytmów\, dźwięków i harmonii.Midnight Express to grupa Łódzkich muzyków\, którzy razem tworzą autorską mieszankę prezentując znane utwory w smooth jazzowych aranżacjach.\nNasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00.Większe grupy (od 4 osób) zachęcamy do wcześniejszej rezerwacji!!!\nZagrają: Basia Wagner – wokal\, Piotr Szeligowski – gitara\, Sławomir Macias – cajon i perkusja\, Huber Krześlak – bas\, Darek Dutkiewicz – klawisze.\n\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźData: 5/12/2026cena: FREE\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie
-URL:https://plasterlodzki.pl/wydarzenia/bandaz-elastyczny/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261206T180000
-DTEND;TZID=Europe/Warsaw:20261206T210000
-DTSTAMP:20261206T071705
-CREATED:20250629T191225Z
-LAST-MODIFIED:20260130T143707Z
-UID:10041980-1796580000-1796590800@plasterlodzki.pl
-SUMMARY:Dżem
-DESCRIPTION:Zapraszamy na sentymentalną podróż po rockowych wspomnieniach i dźwiękach bluesa z zespołem Dżem. Ich piosenki zna chyba każdy\, a możliwość zaśpiewania ich razem z zespołem na żywo to gwarancja niezapomnianych emocji! Na tym koncercie trzeba być\, poczuć muzykę i klimat by przekonać się\, że to jeden z najlepszych koncertów w Waszym życiu. \nDżem z nowym wokalistą – Sebastianem Riedlem. Mówi się o nich „polscy Rolling Stonesi”… I faktycznie – coś w tym jest. Choćby ze względu na źródła muzyki\, żonglowanie stylami\, konsekwencję. Ze względu na staż\, pod względem którego coraz mniej mają równych. Ze względu na nie harcerski tryb życia oczywiście też. No i ze względu na skomplikowane\, nie wolne od dramatów dzieje… Dżem – polski zespół muzyczny grający muzykę z pogranicza rocka i bluesa\, który w 1973 roku założyli bracia Adam i Beno Otrębowie oraz Paweł Berger. Zaliczany do najważniejszych zespołów w historii polskiej muzyki rockowo-bluesowej. Dżem wystąpi w składzie: Sebastian Riedel – śpiew (od 2024) Adam Otręba – gitara (1973-1982\, od 1983) Benedykt „Beno” Otręba – gitara basowa\, śpiew (1973-1976\, od 1980) Jerzy Styczyński – gitara (1979-1981\, od 1981) Zbigniew Szczerbiński – perkusja (od 1992) Janusz Borzucki – instrumenty klawiszowe (od 2005).
-URL:https://plasterlodzki.pl/wydarzenia/siesta-w-drodze-lura/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261206T180000
-DTEND;TZID=Europe/Warsaw:20261206T213000
-DTSTAMP:20261206T071705
-CREATED:20221118T131452Z
-LAST-MODIFIED:20261113T123427Z
-UID:10028923-1796580000-1796592600@plasterlodzki.pl
-SUMMARY:Urwani z Wesela
-DESCRIPTION:Wspólną przygodę zaczęli 2019 roku\, a dziś grają tak\, że rakija sama się nalewa. Inspiracje do działania czerpią z Festiwalu Trąbki w Gučy na którym wystąpili w 2023 r. oraz nietuzinkowych spotkań z ludźmi\, którzy twierdzą\, że „trąba to styl życia”. Ich koncert to połączenie muzycznej eksplozji dźwięku z cardio na żywo.Na scenie dają z siebie 120 decybeli pasji. W repertuarze – bałkańskie klasyki\, autorskie numery i opracowania\, wszystko co da się zagrać na wdechu i wydechu. A jak zapytasz\, skąd ta nazwa… odpowiadają: ” Tego dowiesz się jak nas spotkasz”Bilety 40 złkupbilecik.plhttps://kbq.pl/227335biletyna.plTawerna KejaInfo 609 152 420
-URL:https://plasterlodzki.pl/wydarzenia/super-trio/
-LOCATION:Keja Pub\, Kopernika 46\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261206T190000
-DTEND;TZID=Europe/Warsaw:20261206T220000
-DTSTAMP:20261206T071705
-CREATED:20230317T142725Z
-LAST-MODIFIED:20260724T102556Z
-UID:10030465-1796583600-1796594400@plasterlodzki.pl
-SUMMARY:Jad
-DESCRIPTION:Dancin’ Shoes Gigs & Klub Wooltura zapraszają na koncert:\nJAD – Warszawa\, hardcoreJAD gra szorstki\, szybki punk – osadzony w polskiej tradycji lat 80. i napędzany energią amerykańskiego hardcore. Powstali w Warszawie w 2017 roku i szybko zaczęli koncertowanie. Po drugiej płycie\, „Ból”\, sprawy przyspieszyły – przez ostatnie trzy lata zagrali dziesiątki koncertów w Polsce\, Europie i USA. W 2025 powrócili z nowym albumem – „Odwet”\, który wciąż promują porywającymi koncertami.https://www.facebook.com/jadpunxhttps://www.instagram.com/jad_punk– – –Bilety: https://biletomat.pl/wydarzenia/jad-29092?eventId=350567Gdzie: Łódź\, WoolturaKiedy: 6grudnia 2026\, g. 19:00
-URL:https://plasterlodzki.pl/wydarzenia/guantanamo-party-program-pure-bedlam/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261207T190000
-DTEND;TZID=Europe/Warsaw:20261207T210000
-DTSTAMP:20261207T071703
-CREATED:20230120T095505Z
-LAST-MODIFIED:20261030T105636Z
-UID:10029919-1796670000-1796677200@plasterlodzki.pl
-SUMMARY:Łobaszewska & Mania. intymnie LIVE
-DESCRIPTION:Taką płytę Grażyna Łobaszewska chciała nagrać od dawna. Na żywo\, podczas kameralnych spotkań z publicznością\, jedynie z towarzyszeniem fortepianu.\nGłos: Grażyna Łobaszewska. Akompaniament: Piotr Mania. Usłyszeć będzie można pełen przekrój repertuaru legendy polskiej piosenki. Nad całością czuwał będzie fenomenalny reżyser dźwięku\, Łukasz Sasko.\nHistoria muzyki potwierdza\, że wybitnym wokalistkom warto dać przestrzeń dźwiękami fortepianu. Ella Fitzgerald z Oscarem Petersonem i Ellisem Larkinsem\, Abbey Lincoln z Ranem Blakem\, czy Abbey Lincoln z Hankiem Jonesem – to tylko kilka przykładów ikonicznych albumów. Jesienią tego roku powstanie kolejny: Łobaszewska & Mania intymnie LIVE. Warto być częścią tego wydarzenia.\n—w koncercie udział wezmą:\nGrażyna Łobaszewska – dla wielu Pierwsza Dama Polskiej Piosenki. Legenda polskiej sceny. Nazywana najczarniejszą z białych wokalistek\, polską Arethą Franklin czy współczesną Billie Holiday. Oszałamiający głos\, niepowtarzalna melodyka i absolutna charyzma. Od ponad 50 lat zachwycająca publiczność nie tylko w Polsce.\nPiotr Mania – znakomity pianista\, przyjaciel Grażyny Łobaszewskiej\, m.in. laureat Fryderyka\, współpracujący od lat z czołowymi polskimi i zagranicznymi Artystami.\nŁukasz Sasko – muzyk\, realizator i reżyser dźwięku z piękną wyobraźnią muzyczną i imponującym doświadczeniem\, zdobytym w Polsce i Wielkiej Brytanii\, gdzie pracował z najlepszymi fachowcami w branży
-URL:https://plasterlodzki.pl/wydarzenia/taneczne-walentynki-z-czarna-plyta/
-LOCATION:Keja Pub\, Kopernika 46\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261210T183000
-DTEND;TZID=Europe/Warsaw:20261210T220000
-DTSTAMP:20261210T071704
-CREATED:20230113T094437Z
-LAST-MODIFIED:20261030T143209Z
-UID:10029841-1796927400-1796940000@plasterlodzki.pl
-SUMMARY:Vicky
-DESCRIPTION:VICKY w Łodzi! Solowy koncert finalistki Must Be The Music 2026\nVICKY to dynamiczna raperka i wokalistka\, która hipnotyzuje publiczność niepowtarzalną charyzmą\, celnymi tekstami i wszechstronnym głosem. Szerszej publiczności dała się poznać jako finalistka MBTM 2026\, gdzie swoimi występami zdobyła uznanie jurorów i serca widzów w całej Polsce. Za sobą ma również supporty koncertów u Rycha Peji. Muzykę robi od 6 lat.\nTo nie będzie zwykły koncert – to solowe show pełne mocnych bitów\, melodyjnych refrenów i bezkompromisowej energii\, której musisz doświadczyć na żywo.\n Gdzie: Klub Wooltura\, Łódź (ul. Wólczańska 40) Kiedy: 10.12.2026 r. Otwarcie bramek 18:30 / Koncert 19:30\n BILETY:40 zł – przedsprzedaż55 zł – w dniu koncertu (na bramce)\n Jak kupić bilet w przedsprzedaży?Napisz wiadomość prywatną bezpośrednio do artystki:\n E-mail: vickytojaa@gmail.com\n Wiadomość prywatna na profilach społecznościowych VICKY (Instagram vicky_to_ja / Facebook Vicky ToJa)\nNie zwlekaj\, zgarnij bilet wcześniej i widzimy się pod sceną!
-URL:https://plasterlodzki.pl/wydarzenia/retain-mind-x-prawo-wyboru-x-kresy/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261210T210000
-DTEND;TZID=Europe/Warsaw:20261210T220000
-DTSTAMP:20261210T071704
-CREATED:20221202T161122Z
-LAST-MODIFIED:20261030T101025Z
-UID:10050994-1796936400-1796940000@plasterlodzki.pl
-SUMMARY:Czwartkowe\, Jazzowe Jam Session
-DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
-URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2026-12-10/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261211T190000
-DTEND;TZID=Europe/Warsaw:20261211T223000
-DTSTAMP:20261211T071704
-CREATED:20230217T114354Z
-LAST-MODIFIED:20261113T130906Z
-UID:10030209-1797015600-1797028200@plasterlodzki.pl
-SUMMARY:INFERNAL FLAME / ENJOY THE VIOLENCE / SICKROOM / INCENDIUM
-DESCRIPTION:Infernal Flame – pierwotnie planowany na pozostanie wyłącznie projektem studyjnym – swoje oficjalne zawiązanie datuje na 2024 rok. Wtedy to pod nadzorem Arkadiusza Jabłońskiego (Monroe Sound Studio) zespół zarejestrował finalne ślady na debiutancki album The Grave\, który ukazał się cyfrowo w lutym 2025. Klimatem osadzony na kanwie polskiego black metalu\, w swojej twórczości sięga po liczne inspiracje deathmetalowe. Założycielem projektu jest Daniel 'Vivi’ Walkowiak\, dotychczas udzielający się w poznańskiej formacji Anthem\, dawniej również gitarzysta takich kapel jak Sphere i Viggen. Z czasem do składu dołączyli kolejno Paweł 'Wdowa’ Wdowski (ex-Soulless)\, Daniel 'Beton’ Grotkiewicz (Mesmerized; ex: Anticipate\, Neuronia\, NEX\, Nomaitre\, Gortal\, Fetor; live: Hate [2017-2020])\, oraz Jakub Muranowicz (Sacrimonia\, Dissociated\, Cold Blood\, ex- Diving Stove).\nFB:https://www.facebook.com/infernalflameofficialYT:https://www.youtube.com/channel/UCyukJJ0zmKrV5RNxpREgPSw\nSICKROOM – zespół powstały w 2007 roku w Łowiczu\, po wielu latach muzycznej ewolucji zadomowił się w mieszance black&death metalu przyprawionego poezją. Obecny skład to: Gabriel „Stygmat” Górski (wokal) Maciej „Jimmie” Sadokierski (gitara\, produkcja\, aranżacja) Tomasz „Malowany” Malowaniec (bas) Robert „Żaqu” Zaczkowski (perkusja)\nFB: https://www.facebook.com/sickroomIG: instagram.com/sickroombandYT: https://www.youtube.com/@sickroom669\nENJOY THE VIOLENCE (death/djent – Łódź) – grupa pięciu szaleńców zebrana w jednym miejscu i czasie przez Konrada Jeremusa\, dobrze znanego wszystkim gitarzysty (m.in. ex-Proletaryat). Czy niebanalny\, techniczny metal będący fuzją ich wizji death metalu połączonej z djentem i progresją stanowi właściwy przepis na eliksir nieśmiertelności? W tej kwestii mówimy stanowcze i radykalne: „Być może…”.\nFB: https://www.facebook.com/we.do.etvIG: https://www.instagram.com/we.do.enjoy.the.violence/YT: https://www.youtube.com/@ETV_BAND\nIncendium – jesteśmy czteroosobowym zespołem z Łodzi i gramy nietuzinkową odmianę thrash metalu. Zespół w stałym składzie powstał na początku 2026 roku i aktualnie komponuje nowy materiał.W skład Incendium wchodzą:Mikołaj Nowak- Gitara/WokalBartek „Gąsior” Gąsiorowski- GitaraWiktor Zwierzak- BasDorota Kacprzyk – Perkusja\nFB: https://www.facebook.com/incendium.band\n11.12.2026czasówka TBAWoolturaBilety: 60 PLN (40 PLN dla posiadaczy legitymacji szkolnej/studenckiej)
-URL:https://plasterlodzki.pl/wydarzenia/evil-madness-v-species-night-lord-grimoire-rip/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261211T190000
-DTEND;TZID=Europe/Warsaw:20261211T220000
-DTSTAMP:20261211T071704
-CREATED:20231018T140036Z
-LAST-MODIFIED:20260808T102137Z
-UID:10031979-1797015600-1797026400@plasterlodzki.pl
-SUMMARY:PEJA × DJ DECKS × SLUMS ATTACK - 25 LAT NA LEGALU?
-DESCRIPTION:Jubileuszowa trasa na 25-lecie “Na Legalu?”! Peja / Slums Attack odwiedzą 11 miast z jednym z najważniejszych albumów w historii polskiego hip-hopu. Pierwszy koncert odbędzie się 30 października w warszawskiej Progresji\, a finał zaplanowano na 19 grudnia w Rzeszowie.\nWydany w 2001 roku „Na Legalu?” był przełomem nie tylko w historii Slums Attack\, ale także całej rodzimej sceny rapowej. To właśnie z tej płyty pochodzą takie numery jak „Głucha noc”\, „Jest jedna rzecz” czy „Mój rap\, moja rzeczywistość”. Album szybko pokrył się złotem\, później platyną i na stałe wszedł do kanonu polskiego rapu\, a bezpośrednie teksty Peji o blokowiskach\, wykluczeniu i codzienności stały się ważnym głosem swojego pokolenia.\nPodczas jubileuszowej trasy SLU zagrają „Na Legalu?” w całości\, a oprócz materiału z kultowego wydawnictwa nie zabraknie również najważniejszych utworów z innych etapów ich działalności. Trasa obejmie Warszawę\, Kraków\, Wrocław\, Poznań\, Lublin\, Toruń\, Gdańsk\, Łódź\, Szczecin\, Białystok i Rzeszów.\nPEJA SLUMS ATTACK 11.12.2026 / Łódź\, Scenografia\nPozostałe koncerty:30.10.2026 / Warszawa\, Progresja13.11.2026 / Kraków\, Kwadrat14.11.2026 / Wrocław\, CK A221.11.2026 / Poznań\, MTP28.11.2026 / Lublin\, Dom Kultury29.11.2026 / Toruń\, Lizard King03.12.2026 / Gdańsk\, B9012.12.2026 / Szczecin\, Kosmos18.12.2026 / Białystok\, Zmiana Klimatu (18+)19.12.2026 / Rzeszów\, Pod Palmą\nBILETY: 25latnalegalu.pl\nPunkty sprzedaży: www.winiarybookings.pl\, Going\, Empik Bilety\, Eventim\, Ebilet\, Ticketmaster\nSzanowni Państwo. Prosimy o kupowanie biletów wyłącznie w autoryzowanych punktach sprzedaży. Poprzez kupno wejściówek od osób trzecich możecie zostać Państwo oszukani.\nSzczegóły dotyczące ograniczeń wiekowych na wydarzeniach znajdziesz w naszym regulaminie: https://bit.ly/regulamin_wydarzenia_winiary_bookings\nPisemna zgoda rodzica/opiekuna: https://bit.ly/pisemna_zgoda_rodzica_wb\nW trosce o środowisko zachęcamy Was do pokazywania biletów na telefonie zamiast ich drukowania.\n PEJA SLUMS ATTACK\nhttps://www.facebook.com/PejaSlumsAttackhttps://www.instagram.com/pejaslumsattack/\n”Mój rap\, moja rzeczywistość”: https://youtu.be/exWXXUas4yw?si=zt8_48JFzx7XAn9O”Być nie mieć”: https://youtu.be/-q_Dv4vc5tE?si=cSRlMkSHM4YSWBGx”Głucha noc”: https://youtu.be/FqHVgPQh9oU?si=RwERtAPxTb0mlSOr\n DJ DECKS\nhttps://www.facebook.com/djdecks76https://www.instagram.com/djdecks\n”Z Popiołów”: https://youtu.be/SK1yTVkbEjI?si=WVKC0vldDGqRRfS7”Jakoś idzie”: https://youtu.be/rOv3F9ScKE8?si=R7w39g7JJvttLfP1”Osiem”: https://youtu.be/cSQLh4vi99w?si=yXdLcKAYcP-dfVLW —————————————Wpadaj na Instagramhttp://bit.ly/Nasz-instagramPolub nasz profilhttp://bit.ly/Nasz–Facebook
-URL:https://plasterlodzki.pl/wydarzenia/jelonek/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261211T200000
-DTEND;TZID=Europe/Warsaw:20261211T213000
-DTSTAMP:20261211T071704
-CREATED:20250629T080939Z
-LAST-MODIFIED:20260619T120058Z
-UID:10041674-1797019200-1797024600@plasterlodzki.pl
-SUMMARY:nosowska.xxx
-DESCRIPTION:Jesienią Nosowska wraca do klubów z trasą nosowska.xxx – intymną\, bliską i intensywną\, jak rozmowa\, która zaczyna się od „pamiętasz?”\, a kończy na „to co dalej?”. To szczególny moment: mija 30 lat od solowego debiutu Nosowskiej\, który zaczął się albumem „puk.puk” – płytą elektroniczną\, odważnie inną od tego\, z czym publiczność kojarzyła ją wcześniej. Od tamtej pory jej solowa twórczość stale wymyka się prostym etykietom: od debiutanckiego „puk.puk”\, przez takie albumy jak „sushi”\, „8” i „Basta”\, aż po „DEGRENGOLADĘ” – bywa czuła\, kąśliwa\, taneczna\, melancholijna\, dziwna\, bardzo serio i zupełnie niepoważna. Na koncertach spotkają się więc rzeczy dobrze znane i te\, które dopiero nabierają kształtu. Będzie coś starego – pierwsze solowe przeboje i piosenki\, które dawno zdążyły obrosnąć wspomnieniami. Będzie coś nowego – utwory z kolejnych rozdziałów tej historii i zapowiedź tego\, co przed nami. Będzie też coś pożyczonego – covery przepuszczone przez wrażliwość Nosowskiej\, czyli cudze piosenki\, które na chwilę staną się bardzo jej. I będzie coś\, czego jeszcze nie wypada zdradzać. \nnosowska.xxx – trzy dekady solowej drogi\, jedna jesienna trasa. \n13.11 WARSZAWA STODOŁA \n27.11 WROCŁAW A2 \n04.12 GDAŃSK B90 \n06.12 KRAKÓW STUDIO \n11.12 ŁÓDŹ WYTWÓRNIA \n13.12 WARSZAWA STODOŁA
-URL:https://plasterlodzki.pl/wydarzenia/draksler-bach-masecki-koncert-mentorow-intl-okse/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261211T210000
-DTEND;TZID=Europe/Warsaw:20261211T210000
-DTSTAMP:20261211T071704
-CREATED:20230120T093905Z
-LAST-MODIFIED:20261113T120623Z
-UID:10029909-1797022800-1797022800@plasterlodzki.pl
-SUMMARY:Curious Collections
-DESCRIPTION:Zapraszamy na magiczny wieczór przy koktajlu i muzyce na żywo.\nCurious Collections to projekt łódzkich muzyków zakochanych w piosenkach z poprzedniego wieku. Usłyszycie jazzowe\, bluesowe i rock’n’rollowe klasyki w ich własnych aranżacjach.\nAnna Redlin – wokalPiotr Szeligowski – gitaraSzymon Socher Sochacki – basDaniel Piotrowski – perkusja\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźData: 11/12/2026cena: FREEWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie
-URL:https://plasterlodzki.pl/wydarzenia/live-jazz-szyszka-rutkowski-szkudlarek/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261212T180000
-DTEND;TZID=Europe/Warsaw:20261212T203000
-DTSTAMP:20261212T071705
-CREATED:20250629T191716Z
-LAST-MODIFIED:20261030T145830Z
-UID:10041989-1797098400-1797107400@plasterlodzki.pl
-SUMMARY:Accantus Live 8
-DESCRIPTION:Hamilton. EPIC. Hazbin Hotel. Król Lew. Hadestown. \nJeśli chcecie usłyszeć utwory z tych i wielu innych musicali na żywo\, koniecznie musicie wybrać się na to wydarzenie. Zapraszamy na wyjątkowy wieczór pełen niezapomnianych muzycznych emocji! Na koncertach Accantus Live 8 utalentowani soliści zaprezentują Wam utwory\, które zyskały serca fanów w poprzednich edycjach\, a także nowe\, świeże aranżacje\, które zaskoczą nawet najbardziej zagorzałych miłośników. Czeka na Was mieszanka znanych hitów z musicali\, które już zdążyliście pokochać\, oraz mniej oczywistych kompozycji\, które po raz pierwszy usłyszycie w wykonaniu Accantus na żywo. \nStudio Accantus to zespół znany zarówno z coverów muzyki filmowej i bajkowej\, jak i z tłumaczeń zagranicznych musicali\, które tworzy Dorota Kozielska. Te różnorodne inspiracje będą miały swoje odzwierciedlenie w koncertach\, gdzie usłyszycie pełne spektrum muzycznych opowieści. \nNa trasie towarzyszy zespół pod kierownictwem Kasi Kessling\, składający się z ośmiu znakomitych muzyków\, dodając każdemu występowi wyjątkowej energii muzyki na żywo. Efekty świetlne i dźwiękowe stworzą spektakularne widowisko\, które dostarczy Wam niezapomnianych wrażeń. \nKażdy z wokalistów wnosi do zespołu swoją unikalną osobowość i styl\, co sprawia\, że występy są różnorodne i pełne energii. Ich umiejętności aktorskie wzbogacają koncerty\, nadając im głębię i autentyczność. W trakcie występów nie zabraknie również konferansjerek reżysera\, Bartka Kozielskiego\, które wprowadzą Was w klimat każdego utworu i przybliżą historie stojące za nimi. Gwarantowane muzyczne niespodzianki zarówno dla nowych widzów\, jak i dla stałych fanów! Przygotujcie się na wieczór pełen emocji\, radości i wspólnego przeżywania musicalu! \nCzas trwania koncertu: około 2\,5 godziny z przerwą \nWystąpią: Marta Burdynowicz/Sylwia Grobelna\, Paweł Erdman\, Dominik Fijałkowski/Paweł Skiba\, Aleksandra Gotowicka/Paulina Stekla\, Aleksandra Lewicka/Patrycja Mizerska\, Sebastian Machalski/Maciek Pawlak\, Karol Osentowski\, Jan Popis \noraz Accantus Live Band w składzie: perkusja – Artur Rapacz\, bas – Artur Siejka\, gitara 1 – Michał Chwała\, gitara 2 – Maciej Kopczyński\, skrzypce 1 – Agata Krystek\, skrzypce 2 – Jakub Grott\, wiolonczela – Krysia Wiśniewska/Marysia Sienkiewicz\, piano – Kasia Kessling. \nOrganizator i manager trasy koncertowej: firma SONO – Jacek Radolski\nReżyseria i realizacja dźwięku: Adam Wysocki\nInżynieria systemu\, realizacja dźwięku na scenie\, obsługa backline: Łukasz Łęcki\nKierownictwo techniczne i obsługa backline: Mateusz Rudaś\nReżyseria i realizacja świateł: Krzysztof Gantner i Michał Piskorski (Światłocienie)\nChoreografia i ruch sceniczny: Wiktor Korszla\nPrzygotowanie aktorskie\, prowadzenie prób\, inspicjent: Dorota Kozielska\nReżyseria muzyczna\, opracowanie aranżacji muzycznych\, przygotowanie wokalne: Kasia Kessling\nReżyseria i kierownictwo produkcji\, programowanie DAW\, przygotowanie wokalne\, prowadzenie koncertu: Bartek Kozielski
-URL:https://plasterlodzki.pl/wydarzenia/poluzjanci-2/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261212T180000
-DTEND;TZID=Europe/Warsaw:20261212T210000
-DTSTAMP:20261212T071705
-CREATED:20250502T080556Z
-LAST-MODIFIED:20260724T100919Z
-UID:10050389-1797098400-1797109200@plasterlodzki.pl
-SUMMARY:Piotr Sax - Wieczór z saksofonem
-DESCRIPTION:\,\, Najpiękniejsze melodie świata ”\,\, PIOTR SAX – WIECZÓR Z SAKSOFONEM ” Godzina 18:00 Jesteśmy Music Clubul. Jaracza 13\, ŁódźZapraszam na wyjątkowy wieczór z muzyką\, podczas którego zabrzmią najpiękniejsze melodie znane z całego świata.Usłyszycie romantyczne ballady\, ponadczasowe standardy\, utwory filmowe oraz klasyki jazzu i muzyki rozrywkowej w nastrojowych aranżacjach na saksofon.To koncert dla osób\, które cenią piękne melodie\, kameralną atmosferę i muzykę graną z sercem.W programie m.in : Besame Mucho Harlem Nocturne Only You My Way Hallelujah What a Wonderful World… i wiele innych ponadczasowych melodii\, które od lat wzruszają publiczność na całym świecie. Bilety 35 zł Rezerwacja miejsc: 531 511 500Liczba miejsc jest ograniczona
-URL:https://plasterlodzki.pl/wydarzenia/koncert-saksofonowy-jazz-swing-z-lat-20-30-4/2026-12-12/
-LOCATION:Jesteśmy\, Jaracza 13\, Łódź\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261212T190000
-DTEND;TZID=Europe/Warsaw:20261212T220000
-DTSTAMP:20261212T071705
-CREATED:20221222T221551Z
-LAST-MODIFIED:20260814T120841Z
-UID:10029487-1797102000-1797112800@plasterlodzki.pl
-SUMMARY:REZERWAT
-DESCRIPTION:Rezerwat wraca na scenę \nLegenda łódzkiego rocka powraca w nowym składzie i z nową energią\, ale z tym samym charakterem\, który od lat przyciąga kolejne pokolenia słuchaczy. To koncerty dla tych\, którzy pamiętają ich od zawsze\, i dla tych\, którzy właśnie teraz chcą usłyszeć Rezerwat na żywo.\nPIERWSZA TAŃSZA PULA BILETÓW TYLKO DO KOŃCA SIERPNIA\nBilety:Kupbilecik https://bkb.pl/211331-7a338\nObecny skład zespołu tworzą: Wiktor Daraszkiewicz (gitara)\, Dawid Wajszczyk (wokal)\, Darek „Bedek” Bełdowski(bas)\, Jerzy Wcisło (instrumenty klawiszowe) oraz Piotr Pniak (perkusja). To artyści z dużym doświadczeniem scenicznym\, związani z licznymi projektami rockowymi i alternatywnymi.\nRezerwat\, obecny na scenie od 1982 roku\, wraca z repertuarem obejmującym zarówno najbardziej znane utwory\, w tym „Zaopiekuj się mną”\, jak i inne kompozycje z dorobku zespołu w nowych aranżacjach. Grupa pracuje również nad premierowym materiałem.
-URL:https://plasterlodzki.pl/wydarzenia/bryska/
-LOCATION:Klub Scenografia\, Zachodnia 81/83\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261212T190000
-DTEND;TZID=Europe/Warsaw:20261212T223000
-DTSTAMP:20261212T071705
-CREATED:20221202T211410Z
-LAST-MODIFIED:20260717T125916Z
-UID:10029267-1797102000-1797114600@plasterlodzki.pl
-SUMMARY:Voiceless Space
-DESCRIPTION:Czy można opowiedzieć historie nie ujmując ich w słowa… Tam gdzie ich brakuje dominuje nieograniczona przestrzeń. Udaj się z nam w podróż poprzez bezkresy wielobarwnych dźwięków. Podróżuj poprzez soniczne krajobrazy od głębin ambientu po monumenty riffów razem z trzema instrumentalnymi zespołami:\nYTINIRT to strażnicy wolnego tempa i dziwnych harmonii. Bez pośpiechu. Bez zasad. Bez litości. Zawsze z pełnym przekonaniem\, że tak właśnie ma być.\nAYDEN to instrumentalny zespół rockowy z Poznania. Ich muzyka oparta jest na przestrzennych gitarach\, wyrazistej dynamice i swobodnym podejściu do formy.Każdy utwór rozwija się we własnym rytmie – czasem spokojnie i szeroko\,czasem mocniej i bardziej zdecydowanie. Zamiast klasycznych schematów\, zespół stawia na napięcie i kontrast – między ciszą a głośnością\, między uporządkowaniem a swobodą. To brzmienie\, które nie narzuca się emocjonalnie\,ale daje przestrzeń do własnych wrażeń. Dla tych\, którzy lubią zanurzyć się w dźwięku i dać się poprowadzić bez słów\, Ayden może być odkryciem.\nFAR BEYOND to instrumentalne trio tworzące muzykę z pogranicza post-rocka\, post-metalu i ambientu. Nasze brzmienie odzwierciedla mieszankę inspiracji wszystkich członków zespołu\, łącząc spokojne\, atmosferyczne pasaże z cięższymi riffami.
-URL:https://plasterlodzki.pl/wydarzenia/chimera-zmarlym-devility/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261212T200000
-DTEND;TZID=Europe/Warsaw:20261212T210000
-DTSTAMP:20261212T071705
-CREATED:20180517T134400Z
-LAST-MODIFIED:20261113T123510Z
-UID:10014776-1797105600-1797109200@plasterlodzki.pl
-SUMMARY:Męski Punkt Widzenia
-DESCRIPTION:Zapraszamy na fantastyczną zabawą w pirackich klimatach\nZespół związany z Tawerną Keja od prawie samego początku.Panowie uwielbiają luźną atmosferę i dobrą zabawęWielkie szantowe hity… zawsze na wesołoKapitan Wafel i jego wierna załoga jak zawsze nie zawiodą… tańce i swawole… gwarantowane\nBilety 50 zł\nKupbilecik.plhttps://kbq.pl/227338Biletyna.pl\nTawerna Keja\nInfo 609 152 420
-URL:https://plasterlodzki.pl/wydarzenia/danny-bryant/
-LOCATION:Keja Pub\, Kopernika 46\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261212T210000
-DTEND;TZID=Europe/Warsaw:20261212T223000
-DTSTAMP:20261212T071705
-CREATED:20260305T175638Z
-LAST-MODIFIED:20261113T120652Z
-UID:10039122-1797109200-1797114600@plasterlodzki.pl
-SUMMARY:Qbek i Chypis
-DESCRIPTION:12 grudnia razem z The Dalmore zapraszamy na magiczną podróż koktajlową na bazie tej legendarnej whisky i muzyką na żywo.Zagrają: Qbek i Chypis\nNasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00.Większe grupy (od 4 osób) zachęcamy do wcześniejszej rezerwacji!!!\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźData: 12/12/2026Cena: FREE\nPartnerem wydarzenie jest The Dalmore.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie
-URL:https://plasterlodzki.pl/wydarzenia/zatanczysz-ze-mna-jeszcze-raz-7-urodziny-kija-8/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261215T200000
-DTEND;TZID=Europe/Warsaw:20261215T220000
-DTSTAMP:20261215T071705
-CREATED:20250717T091307Z
-LAST-MODIFIED:20260522T124152Z
-UID:10042439-1797364800-1797372000@plasterlodzki.pl
-SUMMARY:Igor Herbut: Żeremie Tour 2026
-DESCRIPTION:To będzie bardzo intensywna i owocna jesień dla Igora Herbuta i jego słuchaczy. Artysta po dwóch świetnie przyjętych singlach\, oficjalnie ogłosił trasę koncertową „Żeremie”\, która rozpocznie się na chwilę po wydaniu drugiego\, solowego albumu o tym samym tytule. Bilety już dostępne w sprzedaży! \nChoć artysta ostatnimi laty nie próżnował\, to na jego nowy album fani musieli poczekać aż sześć lat. \nOprócz aktywnego koncertowania solo i z zespołem LemON\, Igor był zaangażowany w managementowe wsparcie młodych talentów – odpowiadając za stale rozwijające się kariery Sary James czy Livki. Wziął także udział w licznych projektach artystycznych – Męskie Granie Orkiestra 2025 oraz współpracując między innymi z Miuoshem\, sanah\, Natalią Szroeder\, Marylą Rodowicz i Kasią Lins. \nJak zapowiada Herbut\, nowy solowy album stanowić będzie swoistą kontynuację debiutanckiego „Chrustu”. Tytuł drugiej płyty nawiązuje do poprzednika – nie w sensie dosłownym\, lecz symbolicznym. Chrust będący podstawowym materiałem budulcowym żeremia (domu dla bobrów zbudowanego na wodzie\, chroniącego ich przed drapieżnikami oraz zimnem)\, można odczytywać jako metaforę procesu tworzenia\, budowania własnej przestrzeni i poszukiwania schronienia. \n„Żeremie” będzie kolejnym zapisem osobistych\, intymnych doświadczeń i spostrzeżeń Igora\, choć pisanym już w innym momencie życia. Album zawierać będzie dwanaście utworów i podobnie jak w przypadku pierwszego solo – Igor odpowiada zarówno za muzykę\, tekst jak i produkcję wszystkich z nich.
-URL:https://plasterlodzki.pl/wydarzenia/jucho-2/
-LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261217T210000
-DTEND;TZID=Europe/Warsaw:20261217T220000
-DTSTAMP:20261217T071703
-CREATED:20221202T161122Z
-LAST-MODIFIED:20261030T101025Z
-UID:10050995-1797541200-1797544800@plasterlodzki.pl
-SUMMARY:Czwartkowe\, Jazzowe Jam Session
-DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
-URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2026-12-17/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261218T180000
-DTEND;TZID=Europe/Warsaw:20261218T210000
-DTSTAMP:20261218T071703
-CREATED:20221202T203001Z
-LAST-MODIFIED:20261030T120750Z
-UID:10029253-1797616800-1797627600@plasterlodzki.pl
-SUMMARY:Pull the Wire x Symptone
-DESCRIPTION:Bilety:https://sklep.pullthewire.pl/…/18-grudnia-2026-lodz…/\nPULL THE WIRESzybkie strzały i emocje. Pull the Wire w trasie koncertowej po całej Polsce! Rock and roll jest zgniły? Na pewno nie tutaj. Przyjdź na koncert i posłuchaj\, odpłyń z nami w rejs i weź udział w rodeo. Ogień\, ogień\, rock’n’roll! Pull The Wire to zespół z Żyrardowa\, grający muzykę\, której najbliżej do punk rocka. Ich twórczość i koncerty jest jak wypad z kumplami na piwo. Lirycznie – bez farmazonów i owijania w bawełnę\, o sprawach codziennych\, ważnych i mniej ważnych. Nie zabraknie też niewybrednych żartów i kuflowego humoru. Koncertowo zespół należy do tych którzy na równi dotrzymują kroku swoim fanom jeśli chodzi o dobrą zabawę skutkującą przepoconymi elementami garderoby!\nSYMPTONE to czteroosobowy skład z Rzeszowa\, działający od 2019 roku. Zespół serwuje słuchaczom muzykę z nurtu nu-metalu\, z lekkością eksplorując wytyczane przez siebie muzyczne szlaki. Chwytliwe melodie autorskich kompozycji idą tu w parze z ciężkimi\, choć melodyjnymi riffami oraz charakterystycznym wokalem. W 2022 r. zespół wydał swoją debiutancką płytę „MindBox”\, a w 2025 r. drugi album o tytule „Intencja Złej Woli”\, który aktualnie promuje.\nSkład zespołu:Piotr Kłęczek – WokalTomasz Solecki – BasTomasz Balicki – GitaraŁukasz Zembroń – Perkusja\nKlipy:„Intencja Złej Woli” – https://www.youtube.com/watch?v=3RmFIRdSOh4„Rozpadam Się” – https://www.youtube.com/watch?v=KEehr1kxln4„Człowiek Na Skraju Nierzeczywistości” – https://www.youtube.com/watch?v=1zZd-B-3l1A\nStreaming:https://ffm.bio/symptonehttps://symptone.bandcamp.com/
-URL:https://plasterlodzki.pl/wydarzenia/tenebris-ketha-fanthrash-interferences/
-LOCATION:Klubopiwiarnia\, Narutowicza 7/9\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261218T190000
-DTEND;TZID=Europe/Warsaw:20261218T220000
-DTSTAMP:20261218T071703
-CREATED:20230101T180439Z
-LAST-MODIFIED:20261030T143249Z
-UID:10029654-1797620400-1797631200@plasterlodzki.pl
-SUMMARY:ALL THE SMOKE INSIDE | PUNCHED ORANGE
-DESCRIPTION:BILETY: https://stage24.pl/wyda…/punched-orange-klub-wooltura-9536\nPRZEDSPRZEDAŻ: 50ZŁW DZIEŃ KONCERTU: 60ZŁ\nPUNCHED ORANGE | ALL THE SMOKE INSIDE TOUR | ŁÓDŹPunched Orange wyruszają w trasę ALL THE SMOKE INSIDE TOUR\, promującą ich najnowszy album.Łódź:• Klub Wooltura• Punched Orange•Support: Vivien• ALL THE SMOKE INSIDEKoncert będzie okazją do usłyszenia na żywo materiału z najnowszego albumu Punched Orange oraz wybranych utworów z wcześniejszej działalności zespołu.Zapraszamy!\nPunched Orange to pochodzący z Katowic zespół łączący hard rock\, alternative metal i nu metal. Czerpie z nostalgii lat 2000\, tworząc nowoczesne\, ciężkie i emocjonalne brzmienie.\n\nVivieN to połączenie elementów Post Hardcore\, Nu Rock oraz przestrzennej i odważnej elektroniki. Słychać w niej wpływy takich zespołów jak Underoath\, Being As An Ocean\, Caskets czy Until I Wake.\nMuzyka VivieN to „powiew świeżego powietrza” na polskim rynku muzycznym. Energia na scenie\, mocne hałaśliwe riffy\, przestrzeń i chwytliwe melodie.\nEkipa dorobiła się dwóch profesjonalnych teledysków do singli Konstelacje oraz Chwile. Gotowa EP-ka\, ukaże się w niedługim czasie na platformach streamingowych.”\nSkład:Kamil Szek (wokal) Piotr Jakubczyk (bas) Michał Przybyszewski (gitara) Mateusz Przychodzki (perkusja)\nMuzyka:  Konstelacje: https://youtu.be/Cx4nuf1O9MM?si=1KAGcYsNi84wmRYP Chwile: https://youtu.be/-zjfv6up5Xs?si=A8Upd88ZazK440Qb\nLinki do mediów społecznościowych i Spotify:  Spotify: https://spotify.link/viIT9tz0NJb Instagram: https://www.instagram.com/vivien.band.official… Facebook: https://www.facebook.com/vivien.band.official \nW
-URL:https://plasterlodzki.pl/wydarzenia/amarok-pale-mannequin/
-LOCATION:Wooltura\, Wólczańska 40/42\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261218T190000
-DTEND;TZID=Europe/Warsaw:20261218T210000
-DTSTAMP:20261218T071703
-CREATED:20221202T185909Z
-LAST-MODIFIED:20261030T102547Z
-UID:10029172-1797620400-1797627600@plasterlodzki.pl
-SUMMARY:PAPROSOUND
-DESCRIPTION:PAPROSOUND Energia\, taniec\, humor\, dystans i dobra treść — wszystko w jednym muzycznym kotle!PAPROSOUND to koncertowa przygoda bez gatunkowych ograniczeń. Disco\, folk\, dance\, elektro\, reggae\, hip-hop i wszystko\, co niesie dobrą energię. Projekt powstał w 2024 roku jako soundsystem\, w którym PAPRODZIAD śpiewa swoje największe numery znane z Łąki Łan\, November Project\, współpracy z Gooralem i wielu innych projektów\, a także najnowsze kawałki nagrane m.in. z Kałamagą\, Splay Forever czy Rat Kru. W koncertowej setliście nie brakuje również kilku dobrze znanych coverów.Za PAPROSOUND są już dziesiątki koncertów klubowych i festiwalowych w Polsce i Norwegii oraz autorskie single: „OBYNAMSIE” „MANDALA” „WPOŻĄDŁO” „RAGA WAR” — najnowszy numer inspirowany słowiańskimi słowami mocy. PAPROSOUND tworzą: PAPRODZIAD / Włodek DembowskiŚpiewający filozof znany z Łąki Łan\, November Project i Kazimierskiej Orkiestry Dziadowskiej. Ma na koncie współprace m.in. z Gooralem\, Bilonem HG\, Kałamagą\, Novatorem\, DonGURALesko\, Pono i Grubsonem. Współtwórca festiwalu Kazimiernikejszyn i wykładowca PaproAkademii. ŁUKASZ OSTROWSKICzłowiek orkiestra: raper\, DJ\, harmonijkarz bluesowy\, żeglarz i leśny szwędacz. Stoicki epikurejczyk z ADHD\, fan starej szkoły rapu\, soulu\, reggae i wszystkiego\, co ma w sobie dobrą energię.PAPROSOUND to nie tylko koncert.To taniec\, spotkanie\, energia i wspólna muzyczna podróż. Wpadajcie pod scenę!
-URL:https://plasterlodzki.pl/wydarzenia/normalsi/
-LOCATION:Klub Scenografia\, Zachodnia 81/83\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261218T200000
-DTEND;TZID=Europe/Warsaw:20261218T220000
-DTSTAMP:20261218T071703
-CREATED:20261030T150545Z
-LAST-MODIFIED:20261030T150545Z
-UID:10051198-1797624000-1797631200@plasterlodzki.pl
-SUMMARY:HOME ALONE LIVE IN CONCERT
-DESCRIPTION:170 artystów na scenie i kultowy film „Kevin sam w domu” na wielkim ekranie. Home Alone Live in Concert w Łodzi \nŁódź na trasie jednego z najbardziej spektakularnych świątecznych widowisk na świecie. Już 18 grudnia w Atlas Arenie odbędzie się Home Alone Live in Concert – wyjątkowe wydarzenie\, które od lat zachwyca publiczność na całym świecie\, łącząc kultowy film „Kevin sam w domu” z muzyką wykonywaną na żywo przez orkiestrę symfoniczną i chór. \nNa gigantycznym ekranie widzowie obejrzą kultowy film „Kevin sam w domu”\, a legendarna ścieżka dźwiękowa Johna Williamsa zabrzmi na żywo w wykonaniu orkiestry symfonicznej i chóru. Na scenie wystąpi aż 170 artystów – orkiestra symfoniczna oraz chór\, którzy wspólnie stworzą monumentalne widowisko pełne emocji\, świątecznej atmosfery i muzycznego rozmachu. Home Alone Live In Concert należy do najbardziej cenionych produkcji koncertowo-filmowych na świecie i od lat gromadzi tysiące widzów podczas każdego sezonu świątecznego. \nZa pulpitem dyrygenckim stanie światowej sławy dyrygent Sir Dirk Brossé. Występował z najbardziej renomowanymi orkiestrami świata\, w tym m.in. London Symphony Orchestra\, London Philharmonic Orchestra\, Royal Philharmonic Orchestra\, BBC Concert Orchestra\, Vancouver Opera\, Opéra National de Lyon oraz wieloma innymi zespołami w Europie\, Stanach Zjednoczonych i Azji. \nHumor\, wzruszenia\, świąteczna magia oraz jedna z najbardziej rozpoznawalnych ścieżek dźwiękowych w historii kina sprawiają\, że Home Alone Live in Concert jest wydarzeniem\, które zachwyca zarówno dzieci\, jak i dorosłych. To wyjątkowa okazja\, by przeżyć jedną z najbardziej ukochanych świątecznych historii w zupełnie nowy sposób. W grudniu spotkajmy się z Kevinem\, który przypadkowo zostaje sam w domu\, gdy jego rodzina wyjeżdża na święta\, i musi zmierzyć się z dwoma niezdarnymi włamywaczami. Ta ponadczasowa historia po raz kolejny rozbawi\, wzruszy i wprowadzi wszystkich w prawdziwie świąteczny nastrój! \nDzieci do 7. roku życia (włącznie) mają wstęp bezpłatny\, pod warunkiem że nie zajmują osobnego miejsca siedzącego. Przy wejściu wymagane jest okazanie dokumentu potwierdzającego wiek dziecka.
-URL:https://plasterlodzki.pl/wydarzenia/home-alone-live-in-concert/
-LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
-CATEGORIES:Film,Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261218T200000
-DTEND;TZID=Europe/Warsaw:20261218T210000
-DTSTAMP:20261218T071703
-CREATED:20251010T115101Z
-LAST-MODIFIED:20261030T123256Z
-UID:10037944-1797624000-1797627600@plasterlodzki.pl
-SUMMARY:NINJA EPISKOPAT - "UBRYK" release tour
-DESCRIPTION:NINJA EPISKOPAT | 18.12.2026 | Cyrk Pod Zielonym Xiężycem\n\nNinja Episkopat to zespół powstały w marcu 2021 roku\, łączący wpływy muzyki rozrywkowej\, elektronicznej i jazzowej.Ninję tworzą Patrycja Wybrańczyk\, Krzysztof Hadrych i Alex Clov – muzycy o bogatym doświadczeniu scenicznym i artystycznym\, którzy wspólnie wypracowali bezkompromisowe\, intensywne brzmienie.Ten zespół to wybuchowa mieszanka elektroniki\, jazzowej improwizacji i punkowej energii.Ninja Episkopat balansuje między chaosem a precyzją\, tworząc koncertowe doświadczenie pełne napięcia\, ekspresji i nieoczywistych zwrotów akcji.W 2022 roku zespół zadebiutował EP-ką „God Save The Queer”\, a rok później ukazał się ich pierwszy pełnowymiarowy\, koncepcyjny album „All Thoughts Are Bad Thoughts”\, wydany nakładem Audio Cave. Z tym materiałem grupa koncertowała na najważniejszych festiwalach i scenach w Polsce\, m.in. OFF Festival\, Great September\, Jazz Jantar\, True Tone i Soundrive\, a także za granicą – w Czechach\, Niemczech\, Belgii i Luksemburgu. 22 października 2026 roku ukaże się trzeci koncepcyjny album zespołu – „Ubryk”\, wydany przez 33 Records.\nPatrycja Wybrańczyk – perkusjaKrzysztof Hadrych – gitara elektrycznaAlex Clov – saksofon tenorowy i elektronik\n\nKiedy: 18.12.2026Adres: Rewolucji 1905 roku nr 10Drzwi: 20:00Sugerowana wrzutka: 50 zł\n\nPS. W Cyrku jak w domu\, chodzimy bez butów – weźcie czyste buty na zmianę lub kapcie
-URL:https://plasterlodzki.pl/wydarzenia/prekambr-xix-trio-fontanna-michal-gizycki-piotr-dabrowski-5/
-LOCATION:Cyrk Pod Zielonym Xiężycem\, Próchnika 1\, Łódź\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T071704
-CREATED:20260327T104111Z
-LAST-MODIFIED:20260327T104111Z
-UID:10047634-1797638400-1797724799@plasterlodzki.pl
-SUMMARY:Magic Christmas Concert
-DESCRIPTION:Zapraszamy na magiczny\, spektakularny i otulający koncert największych świątecznych hitów w przepięknych orkiestrowych aranżacjach. Uwielbiane zimowe utwory wykonają wybitni\, utalentowani artyści. \nUsłyszymy i zobaczymy na scenie Kasię Moś\, Kasię Cerekwicką\, Ewelinę Lisowską\, Alicję Szemplińską\, Mietka Szcześniaka\, Staszka Plewniaka\, wystąpi również wyjątkowo energetyczny zespół Sound and Grace oraz Orkiestra Symfoniczna CoOperate Orchestra pod batutą maestro Adama Domurata. \nAll I Want for Christmas\, Last Christmas\, Let it snow\, Rocking around the Christmas tree\, Santa Claus is coming to town\, White Christmas i wiele innych uwielbianych utworów pozwolą poczuć Magię Świąt! Tegoroczna edycja koncertu Magic Christmas Concert wzbogacona zostanie o wszystkim dobrze znane polskie\, zimowe przeboje\, zachęcające do wspólnego śpiewania. \nNastrojowa oprawa wizualna wypełni przestrzeń i będzie wspaniałym tłem dla niezwykłego muzycznego przeżycia. Wsłuchaj się w głosy wyjątkowych artystów i daj się przenieść do niezwykłej krainy świątecznej symfonii. \nCzas trwania koncertu: 1h 45m. \nLink do biletów: https://visualproduction.pl/magic-christmas-concert-lodz-2026/
-URL:https://plasterlodzki.pl/wydarzenia/magic-christmas-concert/
-LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261219T200000
-DTEND;TZID=Europe/Warsaw:20261219T210000
-DTSTAMP:20261219T071704
-CREATED:20251220T230100Z
-LAST-MODIFIED:20260426T100412Z
-UID:10045977-1797710400-1797714000@plasterlodzki.pl
-SUMMARY:Esteriore Brothers
-DESCRIPTION:Viva Italia! Esteriore Brothers po raz pierwszy w Polsce – pełne pasji show z włoskimi hitami\, viralową energią i rodzinną charyzmą! Ponad miliard odsłon online – teraz czas poczuć tę magię na żywo! Nie przegap tej muzycznej uczty! Opis pełny ESTERIORE BROTHERS Po raz pierwszy w Polsce z programem „Viva Italia” Tour 2026 Co sprawia\, że ich koncerty są wyjątkowe? Esteriore Brothers to synonim energii\, pasji i autentyczności. Ich występy to nie tylko muzyka\, to pełne emocji widowiska\, które angażują publiczność od pierwszej do ostatniej nuty. Repertuar obejmuje zarówno ponadczasowe włoskie hity\, takie jak „Volare”\, „Felicità” czy „Sarà perché ti amo”\, jak i autorskie kompozycje z albumów „To Get Her” i „Viva Italia”. Fenomen mediów społecznościowych Ich spontaniczne nagranie z 6 stycznia 2023 roku\, zrealizowane w salonie fryzjerskim Mimmo\, stało się viralem\, zdobywając miliony wyświetleń i przyciągając uwagę fanów na całym świecie. Dziś Esteriore Brothers mogą pochwalić się ponad miliardem odsłon i trzema milionami obserwujących w mediach społecznościowych\, co czyni ich jednymi z najbardziej wpływowych artystów w branży. Uznanie i nagrody W 2024 roku zostali uhonorowani prestiżową nagrodą World Influencer & Blogger Award w kategorii Best Entertainment Influencers\, co potwierdza ich status jako liderów w świecie muzyki i rozrywki. Kim są Esteriore Brothers? Piero\, Mimmo\, Gabriele i Amedeo to nie tylko utalentowani muzycy\, ale przede wszystkim rodzina\, której historia sięga lat 70.\, gdy ich rodzice – Mamma Rosa i Papà Toni – występowali na lokalnych scenach. Dziś bracia kontynuują tę tradycję\, łącząc klasyczne włoskie brzmienia z nowoczesnym stylem\, tworząc niepowtarzalną mieszankę\, która zachwyca publiczność na całym świecie. Nie przegap tej okazji! Koncert Esteriore Brothers to nie tylko muzyczne wydarzenie\, to podróż przez emocje\, wspomnienia i marzenia. To szansa\, by poczuć magię włoskiej muzyki na żywo i stać się częścią niezwykłej historii\, którą bracia tworzą z każdym występem. Zarezerwuj swoje miejsce już dziś i dołącz do grona szczęśliwców\, którzy będą mieli okazję doświadczyć tego wyjątkowego koncertu. Niech muzyka Esteriore Brothers poruszy Twoje serce i pozostawi niezapomniane wspomnienia! \nCzytaj więcej na: https://www.kupbilecik.pl/imprezy/196868/%C5%81%C3%B3d%C5%BA/Esteriore+Brothers+-+%22Viva+Italia%22+Tour+2026/sportu \nu
-URL:https://plasterlodzki.pl/wydarzenia/esteriore-brothers/
-LOCATION:Zatoka Sportu\, Al. Politechniki 10\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261219T210000
-DTEND;TZID=Europe/Warsaw:20261219T235900
-DTSTAMP:20261219T071704
-CREATED:20221118T124800Z
-LAST-MODIFIED:20260515T092148Z
-UID:10028901-1797714000-1797724740@plasterlodzki.pl
-SUMMARY:Skolim
-DESCRIPTION:SKOLIM – KRÓL LATINO PONOWNIE W NARRAGANSET!  NAJBARDZIEJ GORĄCY KONCERT TEJ ZIMY!  19 GRUDNIA 2026 Klub Narraganset – pl. Komuny Paryskiej 5A\, ŁódźPo raz kolejny scena Narraganset zapłonie od latynoskich rytmów! Już 19 grudnia wystąpi u nas jedyny i niepowtarzalny  Skolim  – artysta\, którego hity śpiewa dziś cała Polska!Przygotujcie się na noc pełną tańca\, emocji i niesamowitej energii!„Wyglądasz Idealnie”\, „Kiss Me Baby”\, „Temperatura” i wiele innych hitów zabrzmi NA ŻYWO podczas jednego z najbardziej wyczekiwanych koncertów tej zimy! SKOLIM ponownie wraca do Narraganset\, aby rozgrzać parkiet do czerwoności i stworzyć razem z Wami klimat prawdziwego latino party! To będzie noc pełna świateł\, gorących rytmów i niezapomnianych emocji do samego rana! Co Was czeka? Koncert LIVE Gorący klimat latino Impreza do białego rana Największe hity SKOLIMA Niezapomniana atmosfera i energia! BILETY – I\, II i III PULA: I pula do 22:00 – 40 zł II pula do 23:00 – 60 zł III pula po 23:00 – 80 zł Start imprezy: 21:00 Koncert około 1:00 w nocy Rezerwujcie datę już teraz i wpadajcie na najbardziej gorącą imprezę grudnia w Narraganset!
-URL:https://plasterlodzki.pl/wydarzenia/czwartkowe-karaoke-z-bartkiem/
-LOCATION:Narraganset\, Plac Komuny Paryskiej 5A\, Łódź\, łódzkie
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261224T210000
-DTEND;TZID=Europe/Warsaw:20261224T220000
-DTSTAMP:20261224T071705
-CREATED:20221202T161122Z
-LAST-MODIFIED:20261030T101025Z
-UID:10050996-1798146000-1798149600@plasterlodzki.pl
-SUMMARY:Czwartkowe\, Jazzowe Jam Session
-DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
-URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2026-12-24/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261229T124500
-DTEND;TZID=Europe/Warsaw:20261229T140000
-DTSTAMP:20261228T071704
-CREATED:20240229T194152Z
-LAST-MODIFIED:20261109T093038Z
-UID:10032575-1798548300-1798552800@plasterlodzki.pl
-SUMMARY:BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING
-DESCRIPTION:Zakończ rok spektakularnym finałem – BTS LIVE w kinach! Bijąca rekordy popularności trasa koncertowa BTS\, która zapisuje się na kartach historii\, podbija kolejne kraje Azji\, by teraz trafić na wielki ekran. Dołącz do BTS podczas wielkiego finału trasy w Dżakarcie w grudniu i przeżyj niezapomniane występy oraz niesamowitą energię stadionowego koncertu. Nie przegap okazji\, by zobaczyć BTS WORLD TOUR 'ARIRANG’ w pełnej okazałości na wielkim ekranie w kinach na całym świecie!
-URL:https://plasterlodzki.pl/wydarzenia/turandot/
-LOCATION:Cinema City\, Drewnowska 58\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261229T124500
-DTEND;TZID=Europe/Warsaw:20261229T140000
-DTSTAMP:20261228T071704
-CREATED:20260702T114502Z
-LAST-MODIFIED:20261109T095042Z
-UID:10046843-1798548300-1798552800@plasterlodzki.pl
-SUMMARY:BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING
-DESCRIPTION:Zakończ rok w spektakularnym stylu! BTS na wielkim ekranie kin! Rekordowa trasa koncertowa BTS trwa dalej! Historyczne tournée zespołu po Azji przenosi się do kin\, by fani na całym świecie mogli poczuć wyjątkową atmosferę tego niezwykłego widowiska. Już w grudniu dołącz do BTS podczas wielkiego finału roku w Dżakarcie! Przygotuj się na zapierające dech w piersiach występy\, niezapomniane muzyczne emocje i elektryzującą energię stadionowego koncertu. Nie przegap wyjątkowej okazji\, by zobaczyć BTS WORLD TOUR „ARIRANG” w pełnej okazałości na wielkim ekranie. Poczuj koncertowe emocje i przeżyj to niezwykłe wydarzenie razem z fanami BTS w kinach na całym świecie!
-URL:https://plasterlodzki.pl/wydarzenia/kinomaestro-pl-sezon-2022-23-zemsta-nietoperza-z-wiener-staatsoper-2-2/
-LOCATION:Multikino\, Piłsudskiego 5\, Łódź\, łódzkie\, Polska
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261231T210000
-DTEND;TZID=Europe/Warsaw:20261231T220000
-DTSTAMP:20261231T071704
-CREATED:20221202T161122Z
-LAST-MODIFIED:20261030T101025Z
-UID:10050997-1798750800-1798754400@plasterlodzki.pl
-SUMMARY:Czwartkowe\, Jazzowe Jam Session
-DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
-URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2026-12-31/
-LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
-CATEGORIES:Koncert
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T210000
 DTEND;TZID=Europe/Warsaw:20270107T220000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10050998-1799355600-1799359200@plasterlodzki.pl
@@ -638,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270108T200000
 DTEND;TZID=Europe/Warsaw:20270108T233000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20230810T121912Z
 LAST-MODIFIED:20261030T105724Z
 UID:10051018-1799438400-1799451000@plasterlodzki.pl
@@ -651,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270109T200000
 DTEND;TZID=Europe/Warsaw:20270109T233000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20230810T121912Z
 LAST-MODIFIED:20261030T105724Z
 UID:10051019-1799524800-1799537400@plasterlodzki.pl
@@ -664,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270110T180000
 DTEND;TZID=Europe/Warsaw:20270110T213000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20260327T104144Z
 LAST-MODIFIED:20260327T104144Z
 UID:10047635-1799604000-1799616600@plasterlodzki.pl
@@ -677,7 +79,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270112T190000
 DTEND;TZID=Europe/Warsaw:20270112T203000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20250717T091207Z
 LAST-MODIFIED:20261030T145706Z
 UID:10042437-1799780400-1799785800@plasterlodzki.pl
@@ -690,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T210000
 DTEND;TZID=Europe/Warsaw:20270114T220000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10050999-1799960400-1799964000@plasterlodzki.pl
@@ -703,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270115T190000
 DTEND;TZID=Europe/Warsaw:20270115T230000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20221118T094642Z
 LAST-MODIFIED:20261030T120835Z
 UID:10028805-1800039600-1800054000@plasterlodzki.pl
@@ -716,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270116T200000
 DTEND;TZID=Europe/Warsaw:20270116T220000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20260130T134631Z
 LAST-MODIFIED:20261113T115427Z
 UID:10045469-1800129600-1800136800@plasterlodzki.pl
@@ -729,7 +131,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270116T210000
 DTEND;TZID=Europe/Warsaw:20270116T235900
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20221118T124739Z
 LAST-MODIFIED:20260710T085449Z
 UID:10028900-1800133200-1800143940@plasterlodzki.pl
@@ -742,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20261030T152724Z
 LAST-MODIFIED:20261030T152724Z
 UID:10051224-1800489600-1800575999@plasterlodzki.pl
@@ -755,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T190000
 DTEND;TZID=Europe/Warsaw:20270121T200000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20220514T182245Z
 LAST-MODIFIED:20261113T115446Z
 UID:10027658-1800558000-1800561600@plasterlodzki.pl
@@ -768,7 +170,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T210000
 DTEND;TZID=Europe/Warsaw:20270121T220000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10051000-1800565200-1800568800@plasterlodzki.pl
@@ -781,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20261030T152748Z
 LAST-MODIFIED:20261030T152748Z
 UID:10051225-1800576000-1800662399@plasterlodzki.pl
@@ -794,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270123T190000
 DTEND;TZID=Europe/Warsaw:20270123T210000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20250908T124920Z
 LAST-MODIFIED:20260508T094442Z
 UID:10043092-1800730800-1800738000@plasterlodzki.pl
@@ -807,7 +209,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270123T190000
 DTEND;TZID=Europe/Warsaw:20270123T210000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20260426T113510Z
 LAST-MODIFIED:20260426T113510Z
 UID:10048249-1800730800-1800738000@plasterlodzki.pl
@@ -820,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20261030T152922Z
 LAST-MODIFIED:20261030T152922Z
 UID:10051227-1800748800-1800835199@plasterlodzki.pl
@@ -833,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20261030T152605Z
 LAST-MODIFIED:20261030T152605Z
 UID:10051222-1800921600-1801007999@plasterlodzki.pl
@@ -846,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T210000
 DTEND;TZID=Europe/Warsaw:20270128T220000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20221202T161122Z
 LAST-MODIFIED:20261030T101025Z
 UID:10051001-1801170000-1801173600@plasterlodzki.pl
@@ -859,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20261030T152635Z
 LAST-MODIFIED:20261030T152635Z
 UID:10051223-1801180800-1801267199@plasterlodzki.pl
@@ -872,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270130T180000
 DTEND;TZID=Europe/Warsaw:20270130T223000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20260321T103217Z
 LAST-MODIFIED:20261113T130239Z
 UID:10038685-1801332000-1801348200@plasterlodzki.pl
@@ -885,7 +287,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270130T180000
 DTEND;TZID=Europe/Warsaw:20270130T193000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20250629T081124Z
 LAST-MODIFIED:20260603T100401Z
 UID:10041677-1801332000-1801337400@plasterlodzki.pl
@@ -898,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270131T180000
 DTEND;TZID=Europe/Warsaw:20270131T190000
-DTSTAMP:20261231T071707
+DTSTAMP:20270101T071704
 CREATED:20260426T113544Z
 LAST-MODIFIED:20260426T113544Z
 UID:10048250-1801418400-1801422000@plasterlodzki.pl
@@ -906,6 +308,123 @@ SUMMARY:Golden hits of Queen - z orkiestrą symfoniczną
 DESCRIPTION:„Golden Hits of Queen & Her Majesty Orchestra” – JEDYNY TAKI KONCERT W POLSCE! Przygotuj się na wyjątkowe muzyczne widowisko\, które przeniesie Cię w sam środek złotej ery Queen – w zupełnie nowym\, spektakularnym wydaniu symfonicznym. Po raz pierwszy w Katowicach – produkcja\, która podbija serca publiczności w całej Polsce\, teraz zawita na śląską scenę. To niepowtarzalna okazja\, by doświadczyć tego projektu na żywo w jednej z najbardziej muzycznych przestrzeni w kraju. Na scenie zabrzmią największe hity Queen\, m.in.: „Bohemian Rhapsody”\, „We Are The Champions”\, „Radio Ga Ga”\, „Don’t Stop Me Now” – w nowych\, potężnych aranżacjach symfonicznych\, które nadają tym utworom zupełnie nową głębię i rozmach. Wokal główny: Kamil Franczak. Charyzmatyczny artysta musicalowy\, którego głos łączy siłę rocka z emocjonalną wrażliwością sceny teatralnej. Jego interpretacje porywają publiczność od pierwszych dźwięków. Chórki: Michał Lech. Energia sceniczna i charakterystyczne brzmienie\, które dopełnia całość i buduje wyjątkowy klimat koncertu. Her Majesty Orchestra – zespół wybitnych muzyków współpracujących z filharmoniami i teatrami muzycznymi w Polsce i za granicą. Orkiestra specjalizuje się w projektach symfonicznych z muzyką rozrywkową\, tworząc nowoczesne\, dynamiczne brzmienie łączące klasykę z rockową energią. Dopracowane aranżacje\, precyzja wykonania i ogromna siła sceniczna sprawiają\, że każdy koncert staje się pełnoprawnym spektaklem. To nie jest zwykły koncert. To emocjonalne doświadczenie\, które angażuje wszystkie zmysły – od pierwszego dźwięku aż po finałowy bis. To idealna propozycja: na wyjątkowy wieczór we dwoje na wyjście z przyjaciółmi dla całej rodziny – niezależnie od wieku Dlaczego warto być z nami w Katowicach? – jedyna taka produkcja w Polsce – największe przeboje Queen w wersji symfonicznej – wybitni muzycy i znakomici soliści – spektakularna oprawa i niezapomniana atmosfera Zobacz to na własne oczy – i usłysz Queen tak\, jak nigdy wcześniej. Liczba miejsc ograniczona – nie przegap tej wyjątkowej okazji! \nCzytaj więcej na: https://www.kupbilecik.pl/imprezy/203700/%C5%81%C3%B3d%C5%BA/Golden+hits+of+Queen+-+z+orkiestr%C4%85+symfoniczn%C4%85/
 URL:https://plasterlodzki.pl/wydarzenia/golden-hits-of-queen-z-orkiestra-symfoniczna/
 LOCATION:Filharmonia Łódzka im. Artura Rubinsteina\, Narutowicza 20/22\, Łódź\, łódzkie\, 90-135\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270204T210000
+DTEND;TZID=Europe/Warsaw:20270204T220000
+DTSTAMP:20270101T071705
+CREATED:20221202T161122Z
+LAST-MODIFIED:20261030T101025Z
+UID:10051002-1801774800-1801778400@plasterlodzki.pl
+SUMMARY:Czwartkowe\, Jazzowe Jam Session
+DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
+URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2027-02-04/
+LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270211T210000
+DTEND;TZID=Europe/Warsaw:20270211T220000
+DTSTAMP:20270101T071705
+CREATED:20221202T161122Z
+LAST-MODIFIED:20261030T101025Z
+UID:10051003-1802379600-1802383200@plasterlodzki.pl
+SUMMARY:Czwartkowe\, Jazzowe Jam Session
+DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
+URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2027-02-11/
+LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270212T190000
+DTEND;TZID=Europe/Warsaw:20270212T201500
+DTSTAMP:20270101T071705
+CREATED:20250629T081227Z
+LAST-MODIFIED:20260717T131629Z
+UID:10041679-1802458800-1802463300@plasterlodzki.pl
+SUMMARY:PASIÓN DE BUENA VISTA
+DESCRIPTION:Pasión de Buena Vista ponownie przyjeżdża do Polski! Po ostatnich entuzjastycznie przyjętych show i ogromnym zainteresowaniu publiczności kubańscy artyści wracają\, by ponownie zabrać widzów w pełną rytmu podróż do świata gorących latynoskich rytmów. Od lat zachwycają publiczność na całym świecie\, a ich występy doceniają również miłośnicy legendarnego „Buena Vista Social Club”\, którego muzyczne dziedzictwo do dziś pozostaje symbolem kubańskiej tradycji i inspiracją dla kolejnych pokoleń artystów. \nTo wieczór\, który przenosi publiczność prosto do serca Kuby – na roztańczone ulice Hawany\, pełne muzyki\, kolorów i atmosfery karaibskich nocy. Kubańskie rytmy\, charakterystyczne brzmienia i niepowtarzalny klimat sprawiają\, że publiczność od pierwszych chwil zanurza się w gorącej atmosferze Kuby. \n \nPorywające kubańskie show\, które na pewno rozgrzeje Wasze serca.\n– L’Express \nJeśli zakochałeś się w magii „Buena Vista Social Club”\, to nie możesz przegapić tego widowiska!\n– Der Spiegel \nWyjątkowość Pasión de Buena Vista potwierdza także historia samych artystów. Wielu muzyków tworzących zespół współpracowało z legendarnym Buena Vista Social Club\, uczestnicząc w projektach\, które rozsławiły kubańską muzykę na całym świecie. Artyści dzielili scenę z takimi legendami jak Ibrahim Ferrer\, Juan de Marcos\, Compay Segundo czy Omara Portuondo. \nNa scenie pojawiają się również znakomici tancerze związani z legendarnym kabaretem Tropicana w Hawanie – miejscem\, które od ponad siedemdziesięciu lat zachwyca publiczność widowiskowymi rewiami i wyjątkową atmosferą. Ich sceniczne doświadczenie i wieloletnia obecność na kubańskiej scenie muzycznej nadają temu show autentyczny charakter. \nPasión de Buena Vista to show\, w którym muzyka i taniec tworzą pełen emocji obraz kubańskiej kultury. Dynamiczne choreografie\, charakterystyczne rytmy i charyzmatyczni artyści przenoszą publiczność w świat pełen kolorów\, pasji i karaibskiej energii. Połączenie radości\, nostalgii i autentycznych kubańskich brzmień sprawia\, że każdy koncert staje się wyjątkowym doświadczeniem. \nJuż na początku 2027 roku Pasión de Buena Vista odwiedzi 9 miast w Polsce\, ponownie wypełniając sale koncertowe kubańskimi rytmami\, tańcem i atmosferą gorących karaibskich nocy. \n\nZAPRASZAMY!\n09-02-2027 – Wrocław\, NFM\n10-02-2027 – Katowice\, Miasto Ogrodów\n11-02-2027 – Rzeszów\, Sala Kongresowa ZEN.COM Expo\n12-02-2027 – Łódź\, Wytwórnia\n13-02-2027 – Kraków\, ICE Kraków\n14-02-2027 – Szczecin\, Filharmonia\n15-02-2027 – Gdynia\, Teatr Muzyczny\n16-02-2027 – Warszawa\, Filharmonia Narodowa\n17-02-2027 – Bielsko-Biała\, Cavatina Hall
+URL:https://plasterlodzki.pl/wydarzenia/18-laj-koncert-familijny-jerz-igor/
+LOCATION:Klub Wytwórnia\, Łąkowa 29\, Łódź\, łódzkie\, 90-554\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270218T210000
+DTEND;TZID=Europe/Warsaw:20270218T220000
+DTSTAMP:20270101T071705
+CREATED:20221202T161122Z
+LAST-MODIFIED:20261030T101025Z
+UID:10051004-1802984400-1802988000@plasterlodzki.pl
+SUMMARY:Czwartkowe\, Jazzowe Jam Session
+DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
+URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2027-02-18/
+LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270219T190000
+DTEND;TZID=Europe/Warsaw:20270219T210000
+DTSTAMP:20270101T071705
+CREATED:20230127T103823Z
+LAST-MODIFIED:20261030T102511Z
+UID:10029958-1803063600-1803070800@plasterlodzki.pl
+SUMMARY:FISZ EMADE TWORZYWO
+DESCRIPTION:FISZ EMADE PREMIEROWO W ŁODZI!19.02.2026 | Scenografia\, Łódź\nFISZ EMADE zapraszają na koncert premierowy najnowszego albumu „Człowiek nie do końca” — opowieści o współczesnym człowieku próbującym odnaleźć siebie w rzeczywistości zdominowanej przez technologię\, sztuczną inteligencję i media społecznościowe.\nNowe wydawnictwo stawia ważne pytania o kondycję współczesnego człowieka. Czy w świecie nieustannego przepływu informacji jest jeszcze miejsce na duchowość\, pamięć i przeżywanie żałoby? Czy w kulturze promującej perfekcyjny wizerunek potrafimy zaakceptować własną niedoskonałość? Czy wciąż umiemy zachować empatię\, wrażliwość i odwagę przyznania się do błędów — wartości\, które od zawsze stanowiły o naszym człowieczeństwie?\n„Człowiek nie do końca” nie daje prostych odpowiedzi. To płyta o pamięci\, słabościach\, wątpliwościach i potrzebie zachowania autentyczności w świecie\, w którym algorytmy coraz częściej wpływają na sposób myślenia\, technologia zastępuje doświadczenie\, a cyfrowe wizerunki wypierają prawdziwe emocje.\nPo raz pierwszy w swojej karierze Fisz zaprosił do współpracy tak liczne grono gości. Na albumie usłyszymy m.in. Taco Hemingwaya\, Szczyla\, Jakuba Jana Bryndala oraz Sokoła.\nJuż 19 lutego spotkajmy się w łódzkiej Scenografii\, by wspólnie odkryć na żywo „Człowieka nie do końca”.\nKIEDY: 19.02.2027GDZIE: Klub Scenografia ul. Zachodnia 81/83START: 19:00KONCERT: 20:00BILETY: https://stage24.pl/wyda…/fisz-emade-klub-scenografia-10008
+URL:https://plasterlodzki.pl/wydarzenia/hunter/
+LOCATION:Klub Scenografia\, Zachodnia 81/83\, Łódź\, łódzkie\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DTSTAMP:20270101T071705
+CREATED:20260501T100601Z
+LAST-MODIFIED:20260501T100601Z
+UID:10048381-1803081600-1803167999@plasterlodzki.pl
+SUMMARY:Piotr Rubik – Psałterz Wrześniowy – Jubileusz 20 lat
+DESCRIPTION:Piotr Rubik w Atlas Arenie w 2027. Jubileusz „Psałterza wrześniowego” w Łodzi \nPiotr Rubik wystąpi w Atlas Arenie w Łodzi. Koncert odbędzie się 20 lutego 2027 roku i będzie jubileuszowym wydarzeniem z okazji 20-lecia oratorium „Psałterz wrześniowy”. \nTo jedno z najważniejszych dzieł w dorobku kompozytora\, które od premiery w 2006 roku zdobyło dużą popularność i wpisało się w historię polskiej muzyki współczesnej. \nJubileuszowy koncert Piotra Rubika w Łodzi \nPodczas koncertu publiczność usłyszy utwory do tekstów Zbigniewa Książka. Kompozycje łączą muzykę symfoniczną z wokalem i refleksyjną narracją. \nNa scenie wystąpią: \nPiotr Rubik jako dyrygent i kompozytorsoliścichórorkiestra symfoniczna \nWydarzenie przypomni najważniejsze fragmenty oratorium i będzie miało charakter jubileuszowy. \nKim jest Piotr Rubik? \nPiotr Rubik to kompozytor\, dyrygent i producent muzyczny. Jest absolwentem Akademii Muzycznej im. Fryderyka Chopina w Warszawie. Ukończył również kursy muzyki filmowej\, w tym pod kierunkiem Ennio Morricone. \nKarierę rozpoczynał jako wiolonczelista i koncertmistrz Światowej Orkiestry Jeunesses Musicales. W kolejnych latach współpracował z wieloma polskimi artystami. \nNajwiększą popularność przyniosły mu oratoria\, takie jak „Tryptyk Świętokrzyski”\, „Tu Es Petrus” oraz „Habitat – moje miejsce na Ziemi”. \nAtlas Arena miejscem dużych wydarzeń muzycznych \nKoncert Piotra Rubika to kolejny przykład wydarzenia muzycznego w Atlas Arenie. Obiekt regularnie gości zarówno produkcje międzynarodowe\, jak i największe projekty polskich artystów. \nOrganizator: Your Events Art
+URL:https://plasterlodzki.pl/wydarzenia/piotr-rubik-psalterz-wrzesniowy-jubileusz-20-lat/
+LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270220T180000
+DTEND;TZID=Europe/Warsaw:20270220T235900
+DTSTAMP:20270101T071705
+CREATED:20231103T131936Z
+LAST-MODIFIED:20261113T121440Z
+UID:10032054-1803146400-1803167940@plasterlodzki.pl
+SUMMARY:SOKOŁOWSKI
+DESCRIPTION:Sokołowski i trasa koncertowa „Po drugiej stronie Słońca” w Łodzi!\nBILETY: �https://www.eventim.pl/noapp/event/22393982/?affiliate=KYFPREORDER ALBUMU: https://www.sklep.nocnykochanek.pl/…/sokolowski-po…/ FB: https://www.facebook.com/krzysiekkochaneksokolowski IG: https://www.instagram.com/falkonowski/\nKrzysiek Sokołowski\, wokalista Nocnego Kochanka\, zagra serię koncertów promujących swój drugi solowy album „Po drugiej stronie Słońca”. To okazja\, by znów zobaczyć jego inne\, poważne oblicze – z polskimi tekstami\, osobistymi historiami i muzyką\, w której ciężki rock spotyka się z heavy metalem.Zapowiedziana na styczeń 2027 roku płyta zawiera 10 utworów. Jak sam przyznaje\, nowy materiał jest mocniejszy\, momentami weselszy i bardziej zróżnicowany od debiutu. Wydawnictwo zapowiadają single „Na niebieskiej łodzi” oraz „Król”.Solowa twórczość Sokołowskiego to przestrzeń na emocje i muzyczne pomysły\, które nie trafiają do repertuaru Nocnego Kochanka. Obok mocnych riffów i charakterystycznego wokalu jest tu miejsce na nostalgię\, refleksję i spokojniejsze brzmienia. Koncert przenosi ten świat ze studia na scenę\, nadając utworom energię bezpośredniego spotkania z publicznością.\n„Solowe albumy są dla mnie odskocznią od śmieszkowania z Nocnym Kochankiem” – mówi Krzysiek Sokołowski. Tym razem zaprasza słuchaczy na drugą stronę Słońca.
+URL:https://plasterlodzki.pl/wydarzenia/normalsi-2/
+LOCATION:Klub Scenografia\, Zachodnia 81/83\, Łódź\, łódzkie\, Polska
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270225T210000
+DTEND;TZID=Europe/Warsaw:20270225T220000
+DTSTAMP:20270101T071705
+CREATED:20221202T161122Z
+LAST-MODIFIED:20261030T101025Z
+UID:10051005-1803589200-1803592800@plasterlodzki.pl
+SUMMARY:Czwartkowe\, Jazzowe Jam Session
+DESCRIPTION:Jak co tydzień zapraszamy na czwartkowe\, jazzowe Jam Session w KIJu.Nasze drzwi otwieramy dla Państwa o 18:00. Start koncertu planujemy na godzinę 21:00\n\nZapraszamy WSZYSTKICH muzyków do wspólnego jammowania.\nWażneLokal przeznaczony jest dla osób powyżej 18 roku życia. Osoby niepełnoletnie nie zostaną wpuszczone na wydarzenie\nMiejsce: KIJ\, al. Kościuszki 80/8290-437 ŁódźCena: FREE
+URL:https://plasterlodzki.pl/wydarzenia/ladies-of-soul-jam/2027-02-25/
+LOCATION:KIJ – multitap bar\, Kościuszki 80/82\, Łódź\, łódzkie\, Poland
+CATEGORIES:Koncert
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20270101T071706
+CREATED:20261030T152419Z
+LAST-MODIFIED:20261030T152419Z
+UID:10051218-1803772800-1803859199@plasterlodzki.pl
+SUMMARY:Lady Pank – 45 lat
+DESCRIPTION:Ikona polskiego rocka obchodzi 45-lecie istnienia! Przed nami jubileuszowa trasa Lady Pank! \nZapraszamy na wyjątkowe koncerty\, które zabiorą publiczność w muzyczną podróż przez historię zespołu – pełną ponadczasowych przebojów i prawdziwego rockandrollowego ducha. Członkowie Lady Pank sami opowiedzą ze sceny o najważniejszych – zarówno tych najbardziej znanych\, jak i mniej oczywistych – momentach\, które kształtowały grupę przez ponad cztery dekady. Dla artystów i fanów będzie to sentymentalna\, pełna emocji wyprawa do wspomnień. \nPodczas występów nie zabraknie największych hitów\, które na stałe zapisały się w kanonie polskiej muzyki i od lat łączą kolejne pokolenia słuchaczy. Koncertom towarzyszyć będzie wyjątkowa oprawa multimedialna z archiwalnymi zdjęciami i materiałami filmowymi\, podkreślająca niezwykłą historię zespołu. \n45 lat na scenie to imponujący dorobek\, ale Lady Pank nie zwalnia tempa – na początku 2026 roku ukaże się nowy album studyjny\, a już wkrótce fani usłyszą premierowy singiel zapowiadający to wydawnictwo.
+URL:https://plasterlodzki.pl/wydarzenia/lady-pank-45-lat/
+LOCATION:Atlas Arena\, Bandurskiego 7\, Łódź\, łódzkie\, 94-020\, Polska
 CATEGORIES:Koncert
 END:VEVENT
 END:VCALENDAR
